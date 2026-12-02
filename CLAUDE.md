@@ -47,7 +47,9 @@ that `itz/tesis/` reports on. Its design decisions and skill specs live in `itz/
     something to update, and mark it done with the version that resolved it). Thesis versions (`Loom - Tesis vNN.docx`)
     are generated from `borrador/vNN/` with `herramientas/llenar_tesis.py` + `herramientas/limpiar_obsoleto.py` +
     `herramientas/quitar_instrucciones.py` (drops the template instructions the author removed, listed in
-    `instrucciones_quitadas.json`) + `herramientas/marcar_instrucciones.py` (yellow-highlights template instructions and
+    `instrucciones_quitadas.json`) + `herramientas/llenar_portada.py <docx> borrador/vNN` (author data for the cover and the
+    printing-authorization page from `datos_portada.json`, plus the dedication and CV pages from
+    `borrador/vNN/preliminares/dedicatoria-y-cv.md`) + `herramientas/marcar_instrucciones.py` (yellow-highlights template instructions and
     placeholders) + `herramientas/actualizar_indices.py` (Word fills the table of contents and the figure/graph/table
     indexes), never edited by hand: if the author edits the .docx, carry the change back into `borrador/` or a script.
     Diagrams are Mermaid sources in `itz/tesis/diagramas/*.mmd`, rendered to PNG at scale 3 with

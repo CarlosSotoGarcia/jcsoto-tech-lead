@@ -12,3 +12,4 @@ itz/tesis/evidencia/*/artefactos/**/*.png
 # Documentos personales del trámite de titulación (acta, CURP, RFC, título): nunca al repositorio público
 itz/documentación/JuanSoto_*
 itz/documentación/personales/
+itz/documentación/documentossistemas/

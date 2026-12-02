@@ -1,0 +1,14 @@
+{
+  "_nota": "Datos del autor para la portada y el oficio de autorización de impresión. Cada clave es el texto completo del párrafo de la plantilla; el valor, el texto que lo reemplaza. El número de oficio y su fecha los pone la DEPI; por eso siguen como en la plantilla (y en amarillo). El título es el registrado en la propuesta aprobada, el mismo de la prórroga y de las cartas del comité (decisión del autor, 2026-11-27). Fecha y lugar de la portada: «Zacatecas, Zac., Noviembre 2026» (indicación del autor, 2026-12-01). En el oficio el título va en altas y bajas para que la hoja no se pase a una tercera página.",
+  "reemplazos": {
+    "TÍTULO DEFINITIVO DE LA TESIS (tentativo: Sistema de skills de IA que orquesta el ciclo de desarrollo de una funcionalidad a partir de historias de usuario: de la especificación al Pull Request revisado)": "SISTEMA DE SKILLS DE IA QUE ORQUESTA EL CICLO DE DESARROLLO DE UNA FUNCIONALIDAD A PARTIR DE HISTORIAS DE USUARIO: DE LA ESPECIFICACIÓN AL PULL REQUEST REVISADO",
+    "MAESTRO(A) EN SISTEMAS COMPUTACIONALES": "MAESTRO EN SISTEMAS COMPUTACIONALES",
+    "NOMBRE COMPLETO DEL TESISTA, EN MAYÚSCULAS": "JUAN CARLOS SOTO GARCÍA",
+    "DIRECTOR(A)": "DIRECTORA",
+    "NOMBRE DEL O LA DIRECTOR(A) DE TESIS (pendiente de confirmar)": "M.S.C. MARIANA ORTIZ",
+    "C. Nombre completo del tesista": "C. Juan Carlos Soto García",
+    "TÍTULO DEFINITIVO DE LA TESIS (el mismo de la portada)": "Sistema de skills de IA que orquesta el ciclo de desarrollo de una funcionalidad a partir de historias de usuario: de la especificación al Pull Request revisado",
+    "Que de acuerdo con la opción I (TESIS) presenta para poder obtener el grado de MAESTRO(A) EN SISTEMAS COMPUTACIONALES.": "Que de acuerdo con la opción I (TESIS) presenta para poder obtener el grado de MAESTRO EN SISTEMAS COMPUTACIONALES.",
+    "Zacatecas, Zac., Mes Año": "Zacatecas, Zac., Noviembre 2026"
+  }
+}
