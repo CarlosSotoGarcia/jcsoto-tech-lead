@@ -97,7 +97,7 @@ Fuente: `Proceso Obtención de Grado.pdf`, semestre agosto-diciembre 2026. El tr
 | a | Firma electrónica (e.firma) del SAT | La «Solicitud de certificado de e.firma» que entrega el SAT, en original y copia. Si no se tiene, un PDF con captura de los archivos `.key` y `.cer` y la constancia de situación fiscal del mes en curso en la misma captura. | Enviado por correo (2026-12-01) | No se encontró la solicitud; se usó la alternativa: constancia de situación fiscal del 2026-11-26 y captura de los archivos `.key` y `.cer` (certificado del 2024-04-23, vigente) en un solo PDF. Pendiente: si Escolares la objeta, mandar la captura de nuevo sin el archivo de contraseña a la vista y con constancia del mes. Llevar original y copia. |
 | b | Autorización de impresión | Original y copia; se pide al área académica (coordinación de la maestría). Es el punto 3 de la lista de cotejo. | Falta | Depende de la revisión y la carta del comité; no se puede tener esta semana (ver la nota al final). |
 | c | Acta de nacimiento | Original y copia, sin tachaduras, enmendaduras ni manchas. | Enviado por correo (2026-12-01) | Copia certificada del 2020-02-06; el PDF se bajó a 1.5 MB. Falta sacar copia para el paso 3. |
-| d | CURP | Dos impresiones del formato de `https://www.gob.mx/curp/`, **impresas en el mes en curso**. | Enviado por correo (2026-12-01) | El correo del 2026-12-01 salió con la CURP de noviembre; se descargó la de diciembre y quedó un borrador de respuesta en el mismo hilo para mandarla. Imprimir dos en el mes en que se entregue. |
+| d | CURP | Dos impresiones del formato de `https://www.gob.mx/curp/`, **impresas en el mes en curso**. | Enviado por correo (2026-12-01) | El correo del 2026-12-01 salió con la CURP de noviembre; la de diciembre se mandó ese mismo día como respuesta en el mismo hilo. Imprimir dos en el mes en que se entregue. |
 | e | Certificado de licenciatura | Original y copia, sin tachaduras, enmendaduras ni manchas. | Enviado por correo (2026-12-01) | Se encontró el certificado de estudios (DGEST, agosto 2002 - junio 2007, promedio 84.51) y se escaneó del original: 1.2 MB. Ya no se usa el reverso del título como certificado. Falta copia para el paso 3. |
 | f | Cédula y título de licenciatura | Original y copia, sin tachaduras, enmendaduras ni manchas. | Enviado por correo (2026-12-01) | Un PDF de 1.6 MB: constancia de situación profesional de la SEP (2026-11-21, vigente 30 días; no hay cédula física) y el título escaneado del original por anverso y reverso. Si Escolares no acepta la constancia en lugar de la cédula, lo dirá en su respuesta. |
 | g | Liberación de idioma inglés | Original; nivel B2 de Cambridge o equivalente. Es el punto 4 de la lista de cotejo. | Parcial | Recogerla el 2026-11-23. |
@@ -117,8 +117,8 @@ Reglas: un PDF por documento, de 2 MB como máximo cada uno, escaneado directame
 enmendaduras ni manchas.
 
 **Estado del paso 2 (2026-12-01):** el autor envió el correo el 2026-12-01 con los cinco PDF (CURP, acta, certificado,
-cédula y título, e.firma), todos de menos de 2 MB. La CURP que salió era de noviembre; queda un borrador de respuesta en el
-mismo hilo con la CURP de diciembre, que el autor envía. Siguiente: esperar la respuesta del área de titulación (revisar spam
+cédula y título, e.firma), todos de menos de 2 MB. La CURP que salió era de noviembre; minutos después el autor mandó la de
+diciembre como respuesta en el mismo hilo. Siguiente: esperar la respuesta del área de titulación (revisar spam
 si en dos días hábiles no llega) y preparar originales y copias para el paso 3. Los PDF del envío están en
 `itz/documentación/personales/envio_titulacion/` (fuera del repositorio).
 
@@ -126,6 +126,11 @@ si en dos días hábiles no llega) y preparar originales y copias para el paso 3
 acude al Tecnológico, se pasa a cada área por los documentos pedidos (liberación de proyecto, servicio social e inglés) y se
 presenta todo lo del paso 1 en original y copia. Puede ir otra persona en lugar del egresado. Si en dos días hábiles no hay
 respuesta, revisar la carpeta de spam.
+
+**Estado del paso 3 (2026-12-02): hecho.** El área de titulación dio por completos los documentos digitales (reenvío del
+2026-12-02 con el certificado firmado y la cédula física). El autor hizo los pagos, se tomó las fotografías, sacó el kárdex y
+las copias, y entregó todo en Servicios Escolares. Siguiente: el acto protocolario (defensa), programado para el
+**2026-12-11 a las 11:00**; el plazo era a más tardar en enero de 2027 por la fecha de la CURP.
 
 **Correo de la coordinación de la maestría** (para la autorización de impresión): `coord.msc@zacatecas.tecnm.mx`.
 
