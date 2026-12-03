@@ -1,0 +1,26 @@
+<section class="con-pie" id="comparacion" data-transition="fade">
+<p class="kicker">COMPARACIÓN DE LAS DOS CORRIDAS</p>
+<h2>Las dos completaron el ciclo; ninguna desplegó al primer intento</h2>
+<div class="col" style="gap:30px">
+<div class="row" style="align-items:center; gap:32px"><p style="width:300px"><b>E1c<span class="gl">&#160;ⓘ</span></b> · 44 casos</p>
+<div class="stack"><div class="seg-ok" style="width:1064px"></div><div class="seg-fail" style="width:59px"></div><div class="seg-block" style="width:177px"></div></div></div>
+<div class="row" style="align-items:center; gap:32px"><p style="width:300px"><b>E3c<span class="gl">&#160;ⓘ</span></b> · 101 casos</p>
+<div class="stack"><div class="seg-ok" style="width:875px"></div><div class="seg-fail" style="width:116px"></div><div class="seg-block" style="width:309px"></div></div></div>
+<div class="row" style="gap:44px; margin-left:332px">
+<div class="legend"><div class="swatch" style="background:#2e7d32"></div><p class="small">Aprobados: 82 % y 67 %</p></div>
+<div class="legend"><div class="swatch" style="background:#c62828"></div><p class="small">Fallidos: 5 % y 9 %</p></div>
+<div class="legend"><div class="swatch" style="background:#e2b23c"></div><p class="small">Bloqueados: 14 % y 24 %</p></div>
+</div>
+</div>
+<table style="margin-top:44px">
+<tr class="head"><th style="width:40%">Cifra</th><th>E1c · inventarios</th><th>E3c · agenda de taller</th></tr>
+<tr><td>Observaciones de la primera revisión</td><td>66 (2 bloqueantes, 24 mayores)</td><td>59 (10 mayores)</td></tr>
+<tr><td>Paquetes con el CI<span class="gl">&#160;ⓘ</span> en rojo</td><td>1</td><td>2</td></tr>
+<tr><td>Lanzamientos hasta desplegar</td><td class="bad">2 manuales y 1 automático fallido</td><td class="bad">3 manuales y 4 automáticos fallidos</td></tr>
+</table>
+<div class="grow"></div>
+<div class="verdict"><div class="v ok"><span class="ic">✓</span><p>Las dos corridas completaron el ciclo y aprobaron la mayoría de los casos: 82 % y 67 %.</p></div><div class="v bad"><span class="ic">✗</span><p>Ninguna desplegó al primer intento, y los bloqueados subieron de 14 % a 24 % en el segundo proyecto.</p></div></div>
+<p class="pie"><span class="gl">ⓘ</span> <b>E1c</b> corrida del proyecto de inventarios (Java y Angular) · <b>E3c</b> corrida del proyecto de agenda de taller (Node y React) · <b>CI</b> integración continua: GitHub compila y prueba cada PR</p>
+<div class="footer"><p>Loom · Defensa de tesis · Tabla 5.12 y gráfica 5.3</p><p class="num"></p></div>
+<aside>La comparación sirve para ver la forma de cada corrida, no para comparar calidad: el modelo y la versión de la plataforma cambiaron entre ellas. Tres rasgos se repiten: lo que la revisión no ve aparece al ejecutar; el despliegue es la etapa más frágil; y los bloqueados vienen de datos o cuentas que el ambiente no tenía. Términos de esta diapositiva: E1c = Corrida completa del proyecto P1, control de inventarios (Java con Spring Boot y Angular), 21 de septiembre de 2026. E3c = Corrida completa del proyecto P2, agenda de un taller mecánico (Node con NestJS y React), 26 y 27 de septiembre de 2026. CI = Integración continua: GitHub compila y corre las pruebas de cada Pull Request; Loom no fusiona si no está en verde.</aside>
+</section>

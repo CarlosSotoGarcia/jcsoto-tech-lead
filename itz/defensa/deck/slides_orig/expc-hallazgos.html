@@ -1,0 +1,23 @@
+<section id="expc-hallazgos" data-transition="fade">
+<p class="kicker">PI2 · LO QUE SÍ CAMBIÓ</p>
+<h2>El contexto cambió qué encuentra la revisión</h2>
+<div class="row grow" style="gap:64px">
+<div class="col grow">
+<table>
+<tr class="head"><th style="width:40%">Fuente de la observación</th><th>Con contexto</th><th>Solo el <i>diff</i></th></tr>
+<tr class="loom"><td><b>Criterio de aceptación</b></td><td class="ok">6 relevantes de 13</td><td class="bad">0 de 0</td></tr>
+<tr><td>Arquitectura</td><td>5 de 19</td><td>5 de 15</td></tr>
+<tr><td>Buenas prácticas</td><td>11 de 39</td><td>10 de 50</td></tr>
+<tr><td>Pruebas</td><td>1 de 9</td><td>1 de 7</td></tr>
+<tr><td>Seguridad</td><td>5 de 5</td><td>12 de 20</td></tr>
+</table>
+</div>
+<div class="col" style="width:520px; gap:40px">
+<div class="stat"><p class="big">47</p><p class="lbl">hallazgos relevantes distintos entre las dos revisiones; cada una ve 28</p></div>
+<div class="stat"><p class="big">19 de 28</p><p class="lbl">relevantes de cada condición no tienen equivalente en la otra</p></div>
+</div>
+</div>
+<div class="verdict"><div class="v ok"><span class="ic">✓</span><p>Con contexto aparecen hallazgos que el <i>diff</i> no puede ver: 6 relevantes sobre criterios de aceptación.</p></div><div class="v warn"><span class="ic">◐</span><p>Las dos revisiones se complementan: 19 de los 28 relevantes de cada una no aparecen en la otra.</p></div></div>
+<div class="footer"><p>Loom · Defensa de tesis · Tabla 5.15</p><p class="num"></p></div>
+<aside>Solo con el contexto la revisión puede comprobar el cambio contra los criterios de aceptación: 13 observaciones, 6 relevantes. Sin contexto encontró más problemas de seguridad relevantes, 12 frente a 5, aunque con más ruido alrededor. Las dos revisiones se complementan más de lo que se sustituyen.</aside>
+</section>

@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:07,168
+Después propone la arquitectura: el stack, las entidades y cómo se reparten el backend y el frontend.
+
+2
+00:00:07,118 --> 00:00:10,078
+Una persona la revisa y la aprueba.
+
+3
+00:00:10,078 --> 00:00:18,907
+Con eso, cada historia se divide en paquetes de trabajo pequeños, cada uno con sus dependencias y con los casos de prueba que debe cumplir.
+
+4
+00:00:18,907 --> 00:00:21,289
+Fueron doce paquetes.
+

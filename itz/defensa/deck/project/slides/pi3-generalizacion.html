@@ -1,0 +1,16 @@
+<section class="con-pie" id="pi3-generalizacion" data-transition="fade">
+<p class="kicker">PI3<span class="gl">&#160;ⓘ</span> · GENERALIZACIÓN</p>
+<h2>Las skills no cambiaron; la plataforma tuvo que soltar supuestos del primer proyecto</h2>
+<table>
+<tr class="head"><th style="width:38%">Supuesto de Loom</th><th style="width:34%">Efecto en el segundo proyecto</th><th>Corrección</th></tr>
+<tr><td>Backend y frontend viven en la raíz del repositorio</td><td class="bad">El release<span class="gl">&#160;ⓘ</span> automático falló</td><td class="ok">ADR-0086<span class="gl">&#160;ⓘ</span>: buscar también en apps/, packages/ y services/</td></tr>
+<tr><td>La base de datos llega en variables sueltas y en JDBC</td><td class="bad">El backend no arrancó</td><td class="ok">ADR-0087: DATABASE_URL como secreto</td></tr>
+<tr><td>El rol del caso coincide con el nombre de una cuenta</td><td class="bad">33 de 35 casos bloqueados en una HU<span class="gl">&#160;ⓘ</span></td><td class="ok">ADR-0088: cuenta por actor del rol</td></tr>
+<tr><td>La compuerta<span class="gl">&#160;ⓘ</span> encuentra el proyecto de cada capa</td><td class="bad">La compuerta no se ejecutó</td><td class="bad">Abierto</td></tr>
+</table>
+<div class="grow"></div>
+<div class="verdict"><div class="v ok"><span class="ic">✓</span><p>Las skills<span class="gl">&#160;ⓘ</span> funcionaron sin cambios en el segundo proyecto.</p></div><div class="v bad"><span class="ic">✗</span><p>Cuatro supuestos de la plataforma fallaron: tres se corrigieron con un ADR y uno sigue abierto.</p></div></div>
+<p class="pie"><span class="gl">ⓘ</span> <b>PI3</b> ¿el flujo sirve en otro dominio sin cambiar skills? · <b>Release</b> versión etiquetada que se despliega · <b>ADR</b> registro de decisión de arquitectura · <b>HU</b> historia de usuario · <b>Compuerta</b> comprobación que no depende del modelo · <b>Skill</b> instrucciones que el modelo sigue para una tarea</p>
+<div class="footer"><p>Loom · Defensa de tesis · Apartado 5.2.12</p><p class="num"></p></div>
+<aside>Respuesta parcial a PI3: el flujo completó el ciclo en otro dominio y otro stack sin cambiar ninguna skill, pero hizo falta corregir tres supuestos de la plataforma sobre la forma del proyecto, y queda uno abierto. Lección: las pruebas y la infraestructura deben adaptarse a la forma del código que se genera, no al revés. Términos de esta diapositiva: PI3 = Pregunta 3: ¿el mismo flujo completa el ciclo en dominios distintos cambiando la configuración y no las skills?. release = Versión etiquetada de la aplicación que Loom genera y despliega en Google Cloud cuando se fusionan los paquetes. ADR-0086 = Registro de decisión de arquitectura: un documento numerado por decisión, que no se edita después; un cambio de decisión genera otro. HU = Historia de usuario: un requerimiento escrito desde el punto de vista de quien usa el sistema, con sus criterios de aceptación. compuerta = Comprobación que no depende del modelo (compilar, análisis estático, pruebas, CI) y que debe pasar antes de avanzar. skills = Instrucciones empaquetadas que el modelo sigue para una tarea: especificar, generar casos de prueba, generar código, revisar, probar….</aside>
+</section>

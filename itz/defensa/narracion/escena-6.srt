@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:06,523
+Con los doce paquetes fusionados, Loom genera el release y despliega la aplicación en Google Cloud.
+
+2
+00:00:06,473 --> 00:00:13,539
+Al final prueba la aplicación desplegada: escribe un guion de navegador para cada caso de prueba y lo ejecuta.
+
+3
+00:00:13,539 --> 00:00:16,684
+Treinta y seis de cuarenta y cuatro pasaron.
+
+4
+00:00:16,684 --> 00:00:25,684
+Casi todos los bloqueados pedían algo que el ambiente no tenía, como una cuenta de prueba o un buzón de correo, y Loom explica cada uno.
+

@@ -1,0 +1,84 @@
+{
+  "v": 5,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-03T01:10:00Z"
+  },
+  "lists": "css",
+  "format": {
+    "v": 1,
+    "shared": [
+      "project/deck.css"
+    ]
+  },
+  "title": "Defensa de tesis — Loom",
+  "cover": "portada",
+  "order": [
+    "portada",
+    "problema",
+    "pregunta",
+    "preguntas",
+    "enfoque",
+    "objetivo",
+    "estado-arte",
+    "propuesta",
+    "skills",
+    "plataforma",
+    "metodologia",
+    "demo-video",
+    "e1c",
+    "e3c",
+    "comparacion",
+    "pi1-cobertura",
+    "expc-diseno",
+    "expc-resultado",
+    "expc-hallazgos",
+    "pi5-ejecucion",
+    "pi3-generalizacion",
+    "respuestas",
+    "esfuerzo-humano",
+    "recomendaciones",
+    "trabajo-futuro",
+    "preguntas-abiertas",
+    "cierre",
+    "glosario-1",
+    "glosario-2"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Portada y planteamiento: el problema, las preguntas de investigación, el enfoque y el objetivo.",
+      "start": "portada"
+    },
+    "s2": {
+      "description": "Lo que existe y lo que propone Loom: estado del arte, flujo con contexto, skills y plataforma.",
+      "start": "estado-arte"
+    },
+    "s3": {
+      "description": "Cómo se validó y la demo en video.",
+      "start": "metodologia"
+    },
+    "s4": {
+      "description": "Resultados de las dos corridas piloto y del experimento de control.",
+      "start": "e1c"
+    },
+    "s5": {
+      "description": "Respuestas, esfuerzo humano equivalente, recomendaciones, trabajo futuro, preguntas abiertas y cierre.",
+      "start": "respuestas"
+    },
+    "s6": {
+      "description": "Apéndice: glosario de los términos marcados con ⓘ.",
+      "start": "glosario-1"
+    }
+  },
+  "faces": {
+    "space-grotesk": {
+      "family": "Space Grotesk",
+      "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+    },
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+    }
+  },
+  "designSystems": []
+}

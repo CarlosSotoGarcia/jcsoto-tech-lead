@@ -1,0 +1,48 @@
+{
+  "voz": "es-MX-DaliaNeural",
+  "velocidad": "-5%",
+  "escenas": [
+    {
+      "n": 1,
+      "escena": "Punto de partida",
+      "capturas": "01, 02",
+      "texto": "Este es Loom con un proyecto vacío: un sistema de inventarios del que solo tenemos tres historias de usuario en Jira. Iniciar sesión, recuperar la contraseña y cerrar la sesión. Seleccionamos las tres y arrancamos."
+    },
+    {
+      "n": 2,
+      "escena": "Especificación y casos de prueba",
+      "capturas": "03, 06b, 07b",
+      "texto": "Lo primero que hace Loom es leer cada historia y escribir su especificación. Separa los criterios de aceptación que vienen de la historia de los que infiere, y cuando algo no está claro, no lo decide solo: lo deja como supuesto para que una persona lo confirme. Con la especificación lista, genera los casos de prueba. En las tres historias salieron cuarenta y cuatro."
+    },
+    {
+      "n": 3,
+      "escena": "Arquitectura y paquetes",
+      "capturas": "10, 11, 14b, 16",
+      "texto": "Después propone la arquitectura: el stack, las entidades y cómo se reparten el backend y el frontend. Una persona la revisa y la aprueba. Con eso, cada historia se divide en paquetes de trabajo pequeños, cada uno con sus dependencias y con los casos de prueba que debe cumplir. Fueron doce paquetes."
+    },
+    {
+      "n": 4,
+      "escena": "Generar y revisar",
+      "capturas": "27a, 27c, 27d",
+      "texto": "Ahora viene el código. Para cada paquete, Loom genera la implementación, compila y corre las pruebas en local antes de abrir el Pull Request. Luego la revisión: no mira solo el diff, lo compara contra la historia, sus criterios y sus casos de prueba. Así encuentra lo que falta, no solo lo que está mal escrito."
+    },
+    {
+      "n": 5,
+      "escena": "Cuando algo falla",
+      "capturas": "34, 34b, 34e, 35c",
+      "texto": "Aquí hay un ejemplo real. En el último paquete del frontend, la compilación local falló, la revisión dejó dos observaciones bloqueantes y la integración continua quedó en rojo. Loom no dejó fusionarlo. Una ronda de corrección atendió todo eso, las compuertas pasaron a verde y entonces sí se fusionó."
+    },
+    {
+      "n": 6,
+      "escena": "Desplegar y probar",
+      "capturas": "39c, 42b, 42f (recortada), 41",
+      "texto": "Con los doce paquetes fusionados, Loom genera el release y despliega la aplicación en Google Cloud. Al final prueba la aplicación desplegada: escribe un guion de navegador para cada caso de prueba y lo ejecuta. Treinta y seis de cuarenta y cuatro pasaron. Casi todos los bloqueados pedían algo que el ambiente no tenía, como una cuenta de prueba o un buzón de correo, y Loom explica cada uno."
+    },
+    {
+      "n": 7,
+      "escena": "Cierre",
+      "capturas": "41",
+      "texto": "De tres historias de usuario a una aplicación desplegada y probada, con una persona que decide en los puntos que importan. Eso es Loom."
+    }
+  ]
+}

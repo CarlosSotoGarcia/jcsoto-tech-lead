@@ -1,0 +1,21 @@
+<section id="e1c" data-transition="fade">
+<p class="kicker">RESULTADOS · PRIMER PROYECTO (E1c, INVENTARIOS)</p>
+<h2>El ciclo completo, de tres HUs a la aplicación desplegada y probada</h2>
+<div class="stats">
+<div class="stat in" style="--i:0"><p class="big" style="font-size:80px">44</p><p class="lbl" style="font-size:24px">casos de prueba generados</p></div>
+<div class="stat ok in" style="--i:1"><p class="big" style="font-size:80px">12</p><p class="lbl" style="font-size:24px">paquetes fusionados con su Pull Request</p></div>
+<div class="stat ok in" style="--i:2"><p class="big" style="font-size:80px">36/44</p><p class="lbl" style="font-size:24px">pruebas de humo aprobadas; 2 fallaron y 6 quedaron bloqueadas</p></div>
+<div class="stat in" style="--i:3"><p class="big" style="font-size:80px">$16.67</p><p class="lbl" style="font-size:24px">costo nocional del modelo, en dólares, por 128 llamadas</p></div>
+</div>
+<table style="margin-top:24px; font-size:24px">
+<tr class="head"><th style="width:40%">Etapa</th><th>Resultado</th><th style="width:14%; text-align:right">Minutos</th></tr>
+<tr><td>Especificar, casos, arquitectura, paquetes</td><td>3 HUs, 44 casos, 5 entidades, 12 paquetes</td><td style="text-align:right">7.3</td></tr>
+<tr><td>Generar el código de 12 paquetes</td><td>12 Pull Requests</td><td style="text-align:right">70.7</td></tr>
+<tr><td>Revisar y corregir</td><td>12 revisiones y 1 corrección</td><td style="text-align:right">12.8</td></tr>
+<tr><td>Desplegar y probar</td><td>Release en Google Cloud y pruebas de humo</td><td style="text-align:right">22.2</td></tr>
+</table>
+<div class="grow"></div>
+<div class="verdict"><div class="v ok"><span class="ic">✓</span><p>Ciclo completo: 12 paquetes fusionados, la aplicación desplegada y 36 de 44 casos aprobados.</p></div><div class="v bad"><span class="ic">✗</span><p>2 casos fallaron (bitácora de auditoría) y hubo pasos fuera de Loom: fusionar el PR de despliegue, recrear la base de datos y sembrar cuentas.</p></div></div>
+<div class="footer"><p>Loom · Defensa de tesis · Apartados 5.2.1 a 5.2.8</p><p class="num"></p></div>
+<aside>Stack generado: Java con Spring Boot y Angular. Hubo intervenciones de la persona: reintentar una descomposición, confirmar supuestos, y fuera de Loom fusionar el PR de despliegue, recrear la base de datos y sembrar cuentas de prueba. Minutos: 1.4 + 1.8 + 2.0 + 2.1 = 7.3; 6.6 + 6.2 = 12.8; 8.5 + 13.7 = 22.2.</aside>
+</section>

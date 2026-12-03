@@ -1,0 +1,41 @@
+<template>
+<style>
+#root { position: absolute; inset: 0; background: #f4f0e8; font-family: Inter, sans-serif; color: #14171f; overflow: hidden; }
+.kicker { position: absolute; left: 192px; top: 100px; margin: 0; font-size: 30px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #d9661f; }
+.toma { position: absolute; inset: 0; }
+.marco { position: absolute; overflow: hidden; border-radius: 14px; box-shadow: 0 18px 50px rgba(20,23,31,.28), 0 0 0 1px rgba(20,23,31,.12); background: #0a1220; }
+.lienzo { position: absolute; inset: 0; transform-origin: 0 0; }
+.deriva { position: absolute; inset: 0; transform-origin: 50% 50%; }
+.lienzo img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; }
+.hl { position: absolute; border: 4px solid #ff8a3d; border-radius: 10px; box-shadow: 0 0 0 4px rgba(20,23,31,.55); }
+.rotulo { position: absolute; left: 192px; top: 146px; margin: 0; }
+.rotulo span { display: inline-block; font-size: 36px; font-weight: 700; line-height: 1.15; max-width: 1530px; }
+</style>
+<div id="root" data-composition-id="e3" data-width="1920" data-height="1080">
+<p id="e3-k" class="kicker">3 · Arquitectura y paquetes</p>
+<div id="e3-s3a" class="clip toma" data-start="0.0" data-duration="8.12" data-track-index="1" style="z-index:1"><div id="e3-s3a-m" class="marco" style="left:428px;top:215px;width:1064px;height:665px"><div id="e3-s3a-c" class="lienzo"><div id="e3-s3a-d" class="deriva"><img src="assets/capturas/s3a.png" alt=""></div></div></div></div>
+<div id="e3-s3a-r" class="clip rotulo" data-start="1.2" data-duration="6.52" data-track-index="3" style="z-index:20"><span id="e3-s3a-r-t">Loom propone la arquitectura: stack, entidades, backend y frontend</span></div>
+<div id="e3-s3b" class="clip toma" data-start="7.72" data-duration="3.36" data-track-index="2" style="z-index:2"><div id="e3-s3b-m" class="marco" style="left:428px;top:215px;width:1064px;height:665px"><div id="e3-s3b-c" class="lienzo"><div id="e3-s3b-d" class="deriva"><img src="assets/capturas/s3b.png" alt=""><div id="e3-s3b-h0" class="hl" style="left:51.18%;top:19.33%;width:16.74%;height:6.22%"></div></div></div></div></div>
+<div id="e3-s3b-r" class="clip rotulo" data-start="8.0" data-duration="2.68" data-track-index="3" style="z-index:20"><span id="e3-s3b-r-t">Una persona la revisa y la aprueba</span></div>
+<div id="e3-s3c" class="clip toma" data-start="10.68" data-duration="11.98" data-track-index="1" style="z-index:3"><div id="e3-s3c-m" class="marco" style="left:428px;top:215px;width:1064px;height:665px"><div id="e3-s3c-c" class="lienzo"><div id="e3-s3c-d" class="deriva"><img src="assets/capturas/s3c.png" alt=""><div id="e3-s3c-h0" class="hl" style="left:42.15%;top:30.89%;width:14.31%;height:6.89%"></div></div></div></div></div>
+<div id="e3-s3c-r" class="clip rotulo" data-start="11.2" data-duration="11.46" data-track-index="3" style="z-index:20"><span id="e3-s3c-r-t">Cada historia se divide en paquetes; fueron doce</span></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#e3-s3a-c", {x: 0, y: 0, scale: 1.0}, {x: -240, y: -325, scale: 1.817, duration: 0.9, ease: "power2.inOut"}, 1.25);
+tl.fromTo("#e3-s3a-d", {scale: 1}, {scale: 1.03, duration: 8.12, ease: "none"}, 0.0);
+tl.fromTo("#e3-s3a-m", {opacity: 0}, {opacity: 1, duration: 0.35, ease: "power1.inOut"}, 0.0);
+tl.fromTo("#e3-s3a-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 1.2);
+tl.fromTo("#e3-s3b-c", {x: 0, y: 0, scale: 1.0}, {x: -672, y: 0, scale: 1.9, duration: 0.9, ease: "power2.inOut"}, 8.05);
+tl.fromTo("#e3-s3b-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 8.2);
+tl.fromTo("#e3-s3b-d", {scale: 1}, {scale: 1.03, duration: 3.36, ease: "none"}, 7.72);
+tl.fromTo("#e3-s3b-m", {opacity: 0}, {opacity: 1, duration: 0.4, ease: "power1.inOut"}, 7.72);
+tl.fromTo("#e3-s3b-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 8.0);
+tl.fromTo("#e3-s3c-c", {x: 0, y: 0, scale: 1.0}, {x: -465, y: -101, scale: 1.9, duration: 0.9, ease: "power2.inOut"}, 11.95);
+tl.fromTo("#e3-s3c-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 12.1);
+tl.fromTo("#e3-s3c-d", {scale: 1}, {scale: 1.03, duration: 11.98, ease: "none"}, 10.68);
+tl.fromTo("#e3-s3c-m", {opacity: 0}, {opacity: 1, duration: 0.4, ease: "power1.inOut"}, 10.68);
+tl.fromTo("#e3-s3c-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 11.2);
+window.__timelines["e3"] = tl;
+</script>
+</template>

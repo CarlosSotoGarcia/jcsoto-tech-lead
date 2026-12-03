@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:07,681
+Este es Loom con un proyecto vacío: un sistema de inventarios del que solo tenemos tres historias de usuario en Jira.
+
+2
+00:00:07,631 --> 00:00:12,368
+Iniciar sesión, recuperar la contraseña y cerrar la sesión.
+
+3
+00:00:12,368 --> 00:00:15,539
+Seleccionamos las tres y arrancamos.
+

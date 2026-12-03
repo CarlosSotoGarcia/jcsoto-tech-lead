@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:02,721
+Aquí hay un ejemplo real.
+
+2
+00:00:02,671 --> 00:00:12,065
+En el último paquete del frontend, la compilación local falló, la revisión dejó dos observaciones bloqueantes y la integración continua quedó en rojo.
+
+3
+00:00:12,065 --> 00:00:14,671
+Loom no dejó fusionarlo.
+
+4
+00:00:14,671 --> 00:00:21,407
+Una ronda de corrección atendió todo eso, las compuertas pasaron a verde y entonces sí se fusionó.
+

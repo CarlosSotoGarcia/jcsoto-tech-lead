@@ -13,3 +13,10 @@ itz/tesis/evidencia/*/artefactos/**/*.png
 itz/documentación/JuanSoto_*
 itz/documentación/personales/
 itz/documentación/documentossistemas/
+
+# Medios de la defensa (audio y video generados)
+itz/defensa/**/*.wav
+itz/defensa/**/*.mp3
+itz/defensa/**/*.mp4
+itz/defensa/video/.hyperframes/
+itz/defensa/video/snapshots/

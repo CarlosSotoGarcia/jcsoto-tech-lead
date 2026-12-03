@@ -1,0 +1,51 @@
+<template>
+<style>
+#root { position: absolute; inset: 0; background: #f4f0e8; font-family: Inter, sans-serif; color: #14171f; overflow: hidden; }
+.kicker { position: absolute; left: 192px; top: 100px; margin: 0; font-size: 30px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #d9661f; }
+.toma { position: absolute; inset: 0; }
+.marco { position: absolute; overflow: hidden; border-radius: 14px; box-shadow: 0 18px 50px rgba(20,23,31,.28), 0 0 0 1px rgba(20,23,31,.12); background: #0a1220; }
+.lienzo { position: absolute; inset: 0; transform-origin: 0 0; }
+.deriva { position: absolute; inset: 0; transform-origin: 50% 50%; }
+.lienzo img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; }
+.hl { position: absolute; border: 4px solid #ff8a3d; border-radius: 10px; box-shadow: 0 0 0 4px rgba(20,23,31,.55); }
+.rotulo { position: absolute; left: 192px; top: 146px; margin: 0; }
+.rotulo span { display: inline-block; font-size: 36px; font-weight: 700; line-height: 1.15; max-width: 1530px; }
+</style>
+<div id="root" data-composition-id="e5" data-width="1920" data-height="1080">
+<p id="e5-k" class="kicker">5 · Cuando algo falla</p>
+<div id="e5-s5a" class="clip toma" data-start="0.0" data-duration="13.07" data-track-index="1" style="z-index:1"><div id="e5-s5a-m" class="marco" style="left:228px;top:215px;width:1463px;height:665px"><div id="e5-s5a-c" class="lienzo"><div id="e5-s5a-d" class="deriva"><img src="assets/capturas/s5a.png" alt=""><div id="e5-s5a-h0" class="hl" style="left:46.94%;top:76.36%;width:15.21%;height:10.91%"></div><div id="e5-s5a-h1" class="hl" style="left:67.93%;top:33.45%;width:29.42%;height:13.82%"></div></div></div></div></div>
+<div id="e5-s5a-r" class="clip rotulo" data-start="3.5" data-duration="9.17" data-track-index="3" style="z-index:20"><span id="e5-s5a-r-t">Compilación fallida, dos observaciones bloqueantes y CI en rojo</span></div>
+<div id="e5-s5b" class="clip toma" data-start="12.67" data-duration="3.63" data-track-index="2" style="z-index:2"><div id="e5-s5b-m" class="marco" style="left:228px;top:215px;width:1463px;height:665px"><div id="e5-s5b-c" class="lienzo"><div id="e5-s5b-d" class="deriva"><img src="assets/capturas/s5b.png" alt=""><div id="e5-s5b-h0" class="hl" style="left:67.93%;top:12.73%;width:29.42%;height:13.09%"></div></div></div></div></div>
+<div id="e5-s5b-r" class="clip rotulo" data-start="12.9" data-duration="3.0" data-track-index="3" style="z-index:20"><span id="e5-s5b-r-t">Loom no deja fusionar: ronda de corrección</span></div>
+<div id="e5-s5c" class="clip toma" data-start="15.9" data-duration="3.7" data-track-index="1" style="z-index:3"><div id="e5-s5c-m" class="marco" style="left:201px;top:215px;width:1518px;height:665px"><div id="e5-s5c-c" class="lienzo"><div id="e5-s5c-d" class="deriva"><img src="assets/capturas/s5c.png" alt=""><div id="e5-s5c-h0" class="hl" style="left:51.65%;top:79.25%;width:10.58%;height:10.94%"></div></div></div></div></div>
+<div id="e5-s5c-r" class="clip rotulo" data-start="16.1" data-duration="3.1" data-track-index="3" style="z-index:20"><span id="e5-s5c-r-t">Las compuertas pasan a verde</span></div>
+<div id="e5-s5d" class="clip toma" data-start="19.2" data-duration="3.58" data-track-index="2" style="z-index:4"><div id="e5-s5d-m" class="marco" style="left:193px;top:215px;width:1533px;height:665px"><div id="e5-s5d-c" class="lienzo"><div id="e5-s5d-d" class="deriva"><img src="assets/capturas/s5d.png" alt=""><div id="e5-s5d-h0" class="hl" style="left:52.07%;top:80.00%;width:10.00%;height:11.05%"></div></div></div></div></div>
+<div id="e5-s5d-r" class="clip rotulo" data-start="19.4" data-duration="3.38" data-track-index="3" style="z-index:20"><span id="e5-s5d-r-t">Y entonces sí se fusiona</span></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#e5-s5a-c", {x: 0, y: 0, scale: 1.0}, {x: -785, y: -598, scale: 1.9, duration: 0.9, ease: "power2.inOut"}, 4.05);
+tl.fromTo("#e5-s5a-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 4.2);
+tl.fromTo("#e5-s5a-c", {x: -785, y: -598, scale: 1.9}, {x: -1317, y: -177, scale: 1.9, duration: 0.9, ease: "power2.inOut", immediateRender: false}, 5.45);
+tl.fromTo("#e5-s5a-h1", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 5.6);
+tl.fromTo("#e5-s5a-d", {scale: 1}, {scale: 1.03, duration: 13.07, ease: "none"}, 0.0);
+tl.fromTo("#e5-s5a-m", {opacity: 0}, {opacity: 1, duration: 0.35, ease: "power1.inOut"}, 0.0);
+tl.fromTo("#e5-s5a-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 3.5);
+tl.fromTo("#e5-s5b-c", {x: 0, y: 0, scale: 1.0}, {x: -1317, y: 0, scale: 1.9, duration: 0.9, ease: "power2.inOut"}, 13.05);
+tl.fromTo("#e5-s5b-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 13.2);
+tl.fromTo("#e5-s5b-d", {scale: 1}, {scale: 1.03, duration: 3.63, ease: "none"}, 12.67);
+tl.fromTo("#e5-s5b-m", {opacity: 0}, {opacity: 1, duration: 0.4, ease: "power1.inOut"}, 12.67);
+tl.fromTo("#e5-s5b-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 12.9);
+tl.fromTo("#e5-s5c-c", {x: 0, y: 0, scale: 1.0}, {x: -884, y: -598, scale: 1.9, duration: 0.9, ease: "power2.inOut"}, 16.15);
+tl.fromTo("#e5-s5c-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 16.3);
+tl.fromTo("#e5-s5c-d", {scale: 1}, {scale: 1.03, duration: 3.7, ease: "none"}, 15.9);
+tl.fromTo("#e5-s5c-m", {opacity: 0}, {opacity: 1, duration: 0.4, ease: "power1.inOut"}, 15.9);
+tl.fromTo("#e5-s5c-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 16.1);
+tl.fromTo("#e5-s5d-c", {x: 0, y: 0, scale: 1.0}, {x: -895, y: -598, scale: 1.9, duration: 0.9, ease: "power2.inOut"}, 19.45);
+tl.fromTo("#e5-s5d-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 19.6);
+tl.fromTo("#e5-s5d-d", {scale: 1}, {scale: 1.03, duration: 3.58, ease: "none"}, 19.2);
+tl.fromTo("#e5-s5d-m", {opacity: 0}, {opacity: 1, duration: 0.4, ease: "power1.inOut"}, 19.2);
+tl.fromTo("#e5-s5d-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 19.4);
+window.__timelines["e5"] = tl;
+</script>
+</template>

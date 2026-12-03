@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:07,826
+De tres historias de usuario a una aplicación desplegada y probada, con una persona que decide en los puntos que importan.
+
+2
+00:00:07,776 --> 00:00:09,460
+Eso es Loom.
+

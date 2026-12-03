@@ -1,0 +1,44 @@
+<template>
+<style>
+#root { position: absolute; inset: 0; background: #f4f0e8; font-family: Inter, sans-serif; color: #14171f; overflow: hidden; }
+.kicker { position: absolute; left: 192px; top: 100px; margin: 0; font-size: 30px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #d9661f; }
+.toma { position: absolute; inset: 0; }
+.marco { position: absolute; overflow: hidden; border-radius: 14px; box-shadow: 0 18px 50px rgba(20,23,31,.28), 0 0 0 1px rgba(20,23,31,.12); background: #0a1220; }
+.lienzo { position: absolute; inset: 0; transform-origin: 0 0; }
+.deriva { position: absolute; inset: 0; transform-origin: 50% 50%; }
+.lienzo img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; }
+.hl { position: absolute; border: 4px solid #ff8a3d; border-radius: 10px; box-shadow: 0 0 0 4px rgba(20,23,31,.55); }
+.rotulo { position: absolute; left: 192px; top: 146px; margin: 0; }
+.rotulo span { display: inline-block; font-size: 36px; font-weight: 700; line-height: 1.15; max-width: 1530px; }
+</style>
+<div id="root" data-composition-id="e2" data-width="1920" data-height="1080">
+<p id="e2-k" class="kicker">2 · Especificación y casos de prueba</p>
+<div id="e2-s2a" class="clip toma" data-start="0.0" data-duration="6.12" data-track-index="1" style="z-index:1"><div id="e2-s2a-m" class="marco" style="left:428px;top:215px;width:1064px;height:665px"><div id="e2-s2a-c" class="lienzo"><div id="e2-s2a-d" class="deriva"><img src="assets/capturas/s2a.png" alt=""><div id="e2-s2a-h0" class="hl" style="left:73.19%;top:8.00%;width:24.03%;height:39.56%"></div></div></div></div></div>
+<div id="e2-s2a-r" class="clip rotulo" data-start="1.2" data-duration="4.52" data-track-index="3" style="z-index:20"><span id="e2-s2a-r-t">Loom lee cada historia y escribe su especificación</span></div>
+<div id="e2-s2b" class="clip toma" data-start="5.72" data-duration="11.48" data-track-index="2" style="z-index:2"><div id="e2-s2b-m" class="marco" style="left:428px;top:215px;width:1064px;height:665px"><div id="e2-s2b-c" class="lienzo"><div id="e2-s2b-d" class="deriva"><img src="assets/capturas/s2b.png" alt=""><div id="e2-s2b-h0" class="hl" style="left:18.19%;top:56.89%;width:55.28%;height:19.00%"></div><div id="e2-s2b-h1" class="hl" style="left:18.19%;top:76.89%;width:55.28%;height:18.44%"></div></div></div></div></div>
+<div id="e2-s2b-r" class="clip rotulo" data-start="6.2" data-duration="10.6" data-track-index="3" style="z-index:20"><span id="e2-s2b-r-t">Criterios explícitos e inferidos; lo dudoso queda como supuesto</span></div>
+<div id="e2-s2c" class="clip toma" data-start="16.8" data-duration="8.43" data-track-index="1" style="z-index:3"><div id="e2-s2c-m" class="marco" style="left:428px;top:215px;width:1064px;height:665px"><div id="e2-s2c-c" class="lienzo"><div id="e2-s2c-d" class="deriva"><img src="assets/capturas/s2c.png" alt=""><div id="e2-s2c-h0" class="hl" style="left:29.44%;top:30.89%;width:12.78%;height:6.89%"></div></div></div></div></div>
+<div id="e2-s2c-r" class="clip rotulo" data-start="21.07" data-duration="4.16" data-track-index="3" style="z-index:20"><span id="e2-s2c-r-t">44 casos de prueba en las tres historias</span></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#e2-s2a-c", {x: 0, y: 0, scale: 1.0}, {x: -958, y: -18, scale: 1.9, duration: 0.9, ease: "power2.inOut"}, 1.65);
+tl.fromTo("#e2-s2a-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 1.8);
+tl.fromTo("#e2-s2a-d", {scale: 1}, {scale: 1.03, duration: 6.12, ease: "none"}, 0.0);
+tl.fromTo("#e2-s2a-m", {opacity: 0}, {opacity: 1, duration: 0.35, ease: "power1.inOut"}, 0.0);
+tl.fromTo("#e2-s2a-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 1.2);
+tl.fromTo("#e2-s2b-c", {x: 0, y: 0, scale: 1.0}, {x: -206, y: -336, scale: 1.514, duration: 0.9, ease: "power2.inOut"}, 6.25);
+tl.fromTo("#e2-s2b-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 6.4);
+tl.fromTo("#e2-s2b-c", {x: -206, y: -336, scale: 1.514}, {x: -206, y: -342, scale: 1.514, duration: 0.9, ease: "power2.inOut", immediateRender: false}, 11.45);
+tl.fromTo("#e2-s2b-h1", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 11.6);
+tl.fromTo("#e2-s2b-d", {scale: 1}, {scale: 1.03, duration: 11.48, ease: "none"}, 5.72);
+tl.fromTo("#e2-s2b-m", {opacity: 0}, {opacity: 1, duration: 0.4, ease: "power1.inOut"}, 5.72);
+tl.fromTo("#e2-s2b-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 6.2);
+tl.fromTo("#e2-s2c-c", {x: 0, y: 0, scale: 1.0}, {x: -192, y: -101, scale: 1.9, duration: 0.9, ease: "power2.inOut"}, 17.25);
+tl.fromTo("#e2-s2c-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 17.4);
+tl.fromTo("#e2-s2c-d", {scale: 1}, {scale: 1.03, duration: 8.43, ease: "none"}, 16.8);
+tl.fromTo("#e2-s2c-m", {opacity: 0}, {opacity: 1, duration: 0.4, ease: "power1.inOut"}, 16.8);
+tl.fromTo("#e2-s2c-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 21.07);
+window.__timelines["e2"] = tl;
+</script>
+</template>

@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:02,655
+Ahora viene el código.
+
+2
+00:00:02,605 --> 00:00:10,342
+Para cada paquete, Loom genera la implementación, compila y corre las pruebas en local antes de abrir el Pull Request.
+
+3
+00:00:10,342 --> 00:00:17,907
+Luego la revisión: no mira solo el diff, lo compara contra la historia, sus criterios y sus casos de prueba.
+
+4
+00:00:17,907 --> 00:00:22,302
+Así encuentra lo que falta, no solo lo que está mal escrito.
+

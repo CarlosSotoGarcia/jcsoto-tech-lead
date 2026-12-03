@@ -1,0 +1,43 @@
+<template>
+<style>
+#root { position: absolute; inset: 0; background: #f4f0e8; font-family: Inter, sans-serif; color: #14171f; overflow: hidden; }
+.kicker { position: absolute; left: 192px; top: 100px; margin: 0; font-size: 30px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #d9661f; }
+.toma { position: absolute; inset: 0; }
+.marco { position: absolute; overflow: hidden; border-radius: 14px; box-shadow: 0 18px 50px rgba(20,23,31,.28), 0 0 0 1px rgba(20,23,31,.12); background: #0a1220; }
+.lienzo { position: absolute; inset: 0; transform-origin: 0 0; }
+.deriva { position: absolute; inset: 0; transform-origin: 50% 50%; }
+.lienzo img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; }
+.hl { position: absolute; border: 4px solid #ff8a3d; border-radius: 10px; box-shadow: 0 0 0 4px rgba(20,23,31,.55); }
+.rotulo { position: absolute; left: 192px; top: 146px; margin: 0; }
+.rotulo span { display: inline-block; font-size: 36px; font-weight: 700; line-height: 1.15; max-width: 1530px; }
+</style>
+<div id="root" data-composition-id="e4" data-width="1920" data-height="1080">
+<p id="e4-k" class="kicker">4 · Generar y revisar</p>
+<div id="e4-s4a" class="clip toma" data-start="0.0" data-duration="11.34" data-track-index="1" style="z-index:1"><div id="e4-s4a-m" class="marco" style="left:428px;top:215px;width:1064px;height:665px"><div id="e4-s4a-c" class="lienzo"><div id="e4-s4a-d" class="deriva"><img src="assets/capturas/s4a.png" alt=""><div id="e4-s4a-h0" class="hl" style="left:73.06%;top:7.44%;width:25.07%;height:7.56%"></div></div></div></div></div>
+<div id="e4-s4a-r" class="clip rotulo" data-start="3.2" data-duration="7.74" data-track-index="3" style="z-index:20"><span id="e4-s4a-r-t">Genera, compila y prueba en local antes del Pull Request</span></div>
+<div id="e4-s4b" class="clip toma" data-start="10.94" data-duration="4.56" data-track-index="2" style="z-index:2"><div id="e4-s4b-m" class="marco" style="left:289px;top:215px;width:1341px;height:665px"><div id="e4-s4b-c" class="lienzo"><div id="e4-s4b-d" class="deriva"><img src="assets/capturas/s4b.png" alt=""><div id="e4-s4b-h0" class="hl" style="left:47.11%;top:70.33%;width:14.96%;height:9.33%"></div></div></div></div></div>
+<div id="e4-s4b-r" class="clip rotulo" data-start="11.3" data-duration="3.8" data-track-index="3" style="z-index:20"><span id="e4-s4b-r-t">La revisión compara contra la historia, sus criterios y sus casos</span></div>
+<div id="e4-s4c" class="clip toma" data-start="15.1" data-duration="8.57" data-track-index="1" style="z-index:3"><div id="e4-s4c-m" class="marco" style="left:605px;top:215px;width:709px;height:665px"><div id="e4-s4c-c" class="lienzo"><div id="e4-s4c-d" class="deriva"><img src="assets/capturas/s4c.png" alt=""><div id="e4-s4c-h1" class="hl" style="left:1.25%;top:66.33%;width:45.42%;height:16.78%"></div></div></div></div></div>
+<div id="e4-s4c-r" class="clip rotulo" data-start="15.5" data-duration="8.17" data-track-index="3" style="z-index:20"><span id="e4-s4c-r-t">Observaciones por categoría, incluidos los criterios de aceptación</span></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#e4-s4a-c", {x: 0, y: 0, scale: 1.0}, {x: -958, y: 0, scale: 1.9, duration: 0.9, ease: "power2.inOut"}, 3.35);
+tl.fromTo("#e4-s4a-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 3.5);
+tl.fromTo("#e4-s4a-d", {scale: 1}, {scale: 1.03, duration: 11.34, ease: "none"}, 0.0);
+tl.fromTo("#e4-s4a-m", {opacity: 0}, {opacity: 1, duration: 0.35, ease: "power1.inOut"}, 0.0);
+tl.fromTo("#e4-s4a-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 3.2);
+tl.fromTo("#e4-s4b-c", {x: 0, y: 0, scale: 1.0}, {x: -720, y: -598, scale: 1.9, duration: 0.9, ease: "power2.inOut"}, 11.45);
+tl.fromTo("#e4-s4b-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 11.6);
+tl.fromTo("#e4-s4b-d", {scale: 1}, {scale: 1.03, duration: 4.56, ease: "none"}, 10.94);
+tl.fromTo("#e4-s4b-m", {opacity: 0}, {opacity: 1, duration: 0.4, ease: "power1.inOut"}, 10.94);
+tl.fromTo("#e4-s4b-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 11.3);
+tl.fromTo("#e4-s4c-c", {x: 0, y: 0, scale: 1.0}, {x: 0, y: -69, scale: 1.873, duration: 0.9, ease: "power2.inOut"}, 15.45);
+tl.fromTo("#e4-s4c-c", {x: 0, y: -69, scale: 1.873}, {x: 0, y: -581, scale: 1.873, duration: 0.9, ease: "power2.inOut", immediateRender: false}, 18.35);
+tl.fromTo("#e4-s4c-h1", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 18.5);
+tl.fromTo("#e4-s4c-d", {scale: 1}, {scale: 1.03, duration: 8.57, ease: "none"}, 15.1);
+tl.fromTo("#e4-s4c-m", {opacity: 0}, {opacity: 1, duration: 0.4, ease: "power1.inOut"}, 15.1);
+tl.fromTo("#e4-s4c-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 15.5);
+window.__timelines["e4"] = tl;
+</script>
+</template>

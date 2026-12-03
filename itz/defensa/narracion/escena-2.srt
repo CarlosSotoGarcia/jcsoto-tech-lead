@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:05,168
+Lo primero que hace Loom es leer cada historia y escribir su especificación.
+
+2
+00:00:05,118 --> 00:00:16,197
+Separa los criterios de aceptación que vienen de la historia de los que infiere, y cuando algo no está claro, no lo decide solo: lo deja como supuesto para que una persona lo confirme.
+
+3
+00:00:16,197 --> 00:00:20,473
+Con la especificación lista, genera los casos de prueba.
+
+4
+00:00:20,473 --> 00:00:23,855
+En las tres historias salieron cuarenta y cuatro.
+

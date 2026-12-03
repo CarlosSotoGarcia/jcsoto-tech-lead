@@ -1,0 +1,46 @@
+<template>
+<style>
+#root { position: absolute; inset: 0; background: #f4f0e8; font-family: Inter, sans-serif; color: #14171f; overflow: hidden; }
+.kicker { position: absolute; left: 192px; top: 100px; margin: 0; font-size: 30px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #d9661f; }
+.toma { position: absolute; inset: 0; }
+.marco { position: absolute; overflow: hidden; border-radius: 14px; box-shadow: 0 18px 50px rgba(20,23,31,.28), 0 0 0 1px rgba(20,23,31,.12); background: #0a1220; }
+.lienzo { position: absolute; inset: 0; transform-origin: 0 0; }
+.deriva { position: absolute; inset: 0; transform-origin: 50% 50%; }
+.lienzo img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; }
+.hl { position: absolute; border: 4px solid #ff8a3d; border-radius: 10px; box-shadow: 0 0 0 4px rgba(20,23,31,.55); }
+.rotulo { position: absolute; left: 192px; top: 146px; margin: 0; }
+.rotulo span { display: inline-block; font-size: 36px; font-weight: 700; line-height: 1.15; max-width: 1530px; }
+</style>
+<div id="root" data-composition-id="e6" data-width="1920" data-height="1080">
+<p id="e6-k" class="kicker">6 · Desplegar y probar</p>
+<div id="e6-s6a" class="clip toma" data-start="0.0" data-duration="7.47" data-track-index="1" style="z-index:1"><div id="e6-s6a-m" class="marco" style="left:428px;top:215px;width:1064px;height:665px"><div id="e6-s6a-c" class="lienzo"><div id="e6-s6a-d" class="deriva"><img src="assets/capturas/s6a.png" alt=""><div id="e6-s6a-h0" class="hl" style="left:19.03%;top:43.78%;width:18.61%;height:14.67%"></div></div></div></div></div>
+<div id="e6-s6a-r" class="clip rotulo" data-start="1.2" data-duration="5.87" data-track-index="3" style="z-index:20"><span id="e6-s6a-r-t">Release y despliegue en Google Cloud</span></div>
+<div id="e6-s6b" class="clip toma" data-start="7.07" data-duration="7.47" data-track-index="2" style="z-index:2"><div id="e6-s6b-m" class="marco" style="left:428px;top:215px;width:1064px;height:665px"><div id="e6-s6b-c" class="lienzo"><div id="e6-s6b-d" class="deriva"><img src="assets/capturas/s6b.png" alt=""><div id="e6-s6b-h0" class="hl" style="left:19.58%;top:59.67%;width:50.42%;height:13.44%"></div><div id="e6-s6b-h1" class="hl" style="left:73.06%;top:8.56%;width:24.03%;height:6.89%"></div></div></div></div></div>
+<div id="e6-s6b-r" class="clip rotulo" data-start="7.4" data-duration="6.74" data-track-index="3" style="z-index:20"><span id="e6-s6b-r-t">Pruebas de humo: un guion de navegador por caso de prueba</span></div>
+<div id="e6-s6c" class="clip toma" data-start="14.14" data-duration="12.91" data-track-index="1" style="z-index:3"><div id="e6-s6c-m" class="marco" style="left:398px;top:215px;width:1123px;height:665px"><div id="e6-s6c-c" class="lienzo"><div id="e6-s6c-d" class="deriva"><img src="assets/capturas/s6c.png" alt=""><div id="e6-s6c-h0" class="hl" style="left:2.87%;top:2.12%;width:62.42%;height:7.58%"></div><div id="e6-s6c-h1" class="hl" style="left:2.87%;top:37.42%;width:95.61%;height:24.39%"></div></div></div></div></div>
+<div id="e6-s6c-r" class="clip rotulo" data-start="14.4" data-duration="12.65" data-track-index="3" style="z-index:20"><span id="e6-s6c-r-t">36 de 44 aprobadas en E1c; aquí, la HU-001</span></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#e6-s6a-c", {x: 0, y: 0, scale: 1.0}, {x: -41, y: -313, scale: 1.9, duration: 0.9, ease: "power2.inOut"}, 2.65);
+tl.fromTo("#e6-s6a-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 2.8);
+tl.fromTo("#e6-s6a-d", {scale: 1}, {scale: 1.03, duration: 7.47, ease: "none"}, 0.0);
+tl.fromTo("#e6-s6a-m", {opacity: 0}, {opacity: 1, duration: 0.35, ease: "power1.inOut"}, 0.0);
+tl.fromTo("#e6-s6a-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 1.2);
+tl.fromTo("#e6-s6b-c", {x: 0, y: 0, scale: 1.0}, {x: -261, y: -402, scale: 1.663, duration: 0.9, ease: "power2.inOut"}, 7.45);
+tl.fromTo("#e6-s6b-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 7.6);
+tl.fromTo("#e6-s6b-c", {x: -261, y: -402, scale: 1.663}, {x: -958, y: 0, scale: 1.9, duration: 0.9, ease: "power2.inOut", immediateRender: false}, 9.95);
+tl.fromTo("#e6-s6b-h1", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 10.1);
+tl.fromTo("#e6-s6b-d", {scale: 1}, {scale: 1.03, duration: 7.47, ease: "none"}, 7.07);
+tl.fromTo("#e6-s6b-m", {opacity: 0}, {opacity: 1, duration: 0.4, ease: "power1.inOut"}, 7.07);
+tl.fromTo("#e6-s6b-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 7.4);
+tl.fromTo("#e6-s6c-c", {x: 0, y: 0, scale: 1.0}, {x: 0, y: 0, scale: 1.344, duration: 0.9, ease: "power2.inOut"}, 14.35);
+tl.fromTo("#e6-s6c-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 14.5);
+tl.fromTo("#e6-s6c-c", {x: 0, y: 0, scale: 1.344}, {x: 0, y: 0, scale: 1.0, duration: 0.9, ease: "power2.inOut", immediateRender: false}, 17.35);
+tl.fromTo("#e6-s6c-h1", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 17.5);
+tl.fromTo("#e6-s6c-d", {scale: 1}, {scale: 1.03, duration: 12.91, ease: "none"}, 14.14);
+tl.fromTo("#e6-s6c-m", {opacity: 0}, {opacity: 1, duration: 0.4, ease: "power1.inOut"}, 14.14);
+tl.fromTo("#e6-s6c-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 14.4);
+window.__timelines["e6"] = tl;
+</script>
+</template>

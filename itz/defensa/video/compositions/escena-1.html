@@ -1,0 +1,34 @@
+<template>
+<style>
+#root { position: absolute; inset: 0; background: #f4f0e8; font-family: Inter, sans-serif; color: #14171f; overflow: hidden; }
+.kicker { position: absolute; left: 192px; top: 100px; margin: 0; font-size: 30px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #d9661f; }
+.toma { position: absolute; inset: 0; }
+.marco { position: absolute; overflow: hidden; border-radius: 14px; box-shadow: 0 18px 50px rgba(20,23,31,.28), 0 0 0 1px rgba(20,23,31,.12); background: #0a1220; }
+.lienzo { position: absolute; inset: 0; transform-origin: 0 0; }
+.deriva { position: absolute; inset: 0; transform-origin: 50% 50%; }
+.lienzo img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; }
+.hl { position: absolute; border: 4px solid #ff8a3d; border-radius: 10px; box-shadow: 0 0 0 4px rgba(20,23,31,.55); }
+.rotulo { position: absolute; left: 192px; top: 146px; margin: 0; }
+.rotulo span { display: inline-block; font-size: 36px; font-weight: 700; line-height: 1.15; max-width: 1530px; }
+</style>
+<div id="root" data-composition-id="e1" data-width="1920" data-height="1080">
+<p id="e1-k" class="kicker">1 · Punto de partida</p>
+<div id="e1-s1a" class="clip toma" data-start="0.0" data-duration="9.23" data-track-index="1" style="z-index:1"><div id="e1-s1a-m" class="marco" style="left:428px;top:215px;width:1064px;height:665px"><div id="e1-s1a-c" class="lienzo"><div id="e1-s1a-d" class="deriva"><img src="assets/capturas/s1a.png" alt=""></div></div></div></div>
+<div id="e1-s1a-r" class="clip rotulo" data-start="1.6" data-duration="7.23" data-track-index="3" style="z-index:20"><span id="e1-s1a-r-t">Proyecto nuevo: tres historias de usuario en Jira</span></div>
+<div id="e1-s1b" class="clip toma" data-start="8.83" data-duration="8.67" data-track-index="2" style="z-index:2"><div id="e1-s1b-m" class="marco" style="left:428px;top:215px;width:1064px;height:665px"><div id="e1-s1b-c" class="lienzo"><div id="e1-s1b-d" class="deriva"><img src="assets/capturas/s1b.png" alt=""><div id="e1-s1b-h0" class="hl" style="left:20.83%;top:60.78%;width:48.33%;height:16.00%"></div></div></div></div></div>
+<div id="e1-s1b-r" class="clip rotulo" data-start="9.1" data-duration="8.4" data-track-index="3" style="z-index:20"><span id="e1-s1b-r-t">Se seleccionan las tres y arranca la fase 1</span></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#e1-s1a-c", {x: 0, y: 0, scale: 1.0}, {x: -129, y: -84, scale: 1.392, duration: 0.9, ease: "power2.inOut"}, 2.65);
+tl.fromTo("#e1-s1a-d", {scale: 1}, {scale: 1.03, duration: 9.23, ease: "none"}, 0.0);
+tl.fromTo("#e1-s1a-m", {opacity: 0}, {opacity: 1, duration: 0.35, ease: "power1.inOut"}, 0.0);
+tl.fromTo("#e1-s1a-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 1.6);
+tl.fromTo("#e1-s1b-c", {x: 0, y: 0, scale: 1.0}, {x: -299, y: -462, scale: 1.736, duration: 0.9, ease: "power2.inOut"}, 9.05);
+tl.fromTo("#e1-s1b-h0", {opacity: 0, scale: 1.12}, {opacity: 1, scale: 1, duration: 0.3, ease: "power3.out"}, 9.2);
+tl.fromTo("#e1-s1b-d", {scale: 1}, {scale: 1.03, duration: 8.67, ease: "none"}, 8.83);
+tl.fromTo("#e1-s1b-m", {opacity: 0}, {opacity: 1, duration: 0.4, ease: "power1.inOut"}, 8.83);
+tl.fromTo("#e1-s1b-r-t", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power2.out"}, 9.1);
+window.__timelines["e1"] = tl;
+</script>
+</template>

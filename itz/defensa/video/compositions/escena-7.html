@@ -1,0 +1,19 @@
+<template>
+<style>
+#root { position: absolute; inset: 0; background: #14171f; color: #f4f0e8; font-family: Inter, sans-serif; overflow: hidden; }
+.kicker { position: absolute; left: 192px; top: 104px; margin: 0; font-size: 30px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #d9661f; }
+#e7-linea { position: absolute; left: 192px; top: 330px; width: 1500px; margin: 0; font-size: 68px; font-weight: 700; line-height: 1.18; }
+#e7-marca { position: absolute; left: 192px; top: 760px; margin: 0; font-size: 120px; font-weight: 900; letter-spacing: -.02em; color: #d9661f; }
+</style>
+<div id="root" data-composition-id="e7" data-width="1920" data-height="1080">
+<p id="e7-k" class="kicker">7 · Cierre</p>
+<p id="e7-linea" data-hold="true">De tres historias de usuario a una aplicación desplegada y probada, con una persona que decide en los puntos que importan.</p>
+<p id="e7-marca">Loom</p>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#e7-linea", {opacity: 0, y: 16}, {opacity: 1, y: 0, duration: 0.6, ease: "power2.out"}, 0.6);
+tl.fromTo("#e7-marca", {opacity: 0, y: 16}, {opacity: 1, y: 0, duration: 0.5, ease: "power2.out"}, 8.38);
+window.__timelines["e7"] = tl;
+</script>
+</template>
