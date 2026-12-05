@@ -2,18 +2,18 @@
 <p class="kicker">ESTADO DEL ARTE</p>
 <h2>Cada línea de trabajo automatiza bien un tramo; ninguna combina los cuatro rasgos</h2>
 <table style="font-size:24px">
-<tr class="head"><th style="width:34%">Trabajo</th><th>Parte de una HU<span class="gl">&#160;ⓘ</span></th><th>Revisión con HU y arquitectura</th><th>Validación en un ambiente</th><th>Hasta el despliegue</th></tr>
+<tr class="head"><th style="width:34%">Trabajo</th><th>Parte de una HU<span class="gl">ⁱ</span></th><th>Revisión con HU y arquitectura</th><th>Validación en un ambiente</th><th>Hasta el despliegue</th></tr>
 <tr><td>SWE-bench, SWE-agent, Agentless</td><td class="bad">No (issue)</td><td class="bad">No</td><td class="bad">No</td><td class="bad">No</td></tr>
 <tr><td>MetaGPT y ChatDev</td><td class="bad">No (idea de producto)</td><td class="warn">No descrito</td><td class="warn">No descrito</td><td class="bad">No</td></tr>
 <tr><td>Copilot, agente en la nube</td><td class="bad">No (tarea o issue)</td><td class="warn">No descrito</td><td class="warn">No descrito</td><td class="bad">No</td></tr>
 <tr><td>Claude Code</td><td class="bad">No (instrucción o issue)</td><td class="warn">No descrito</td><td class="warn">No descrito</td><td class="warn">No descrito</td></tr>
-<tr><td>Revisores industriales y SGCR</td><td class="bad">No (Pull Request<span class="gl">&#160;ⓘ</span>)</td><td class="warn">Solo SGCR, con reglas</td><td class="bad">No</td><td class="bad">No</td></tr>
+<tr><td>Revisores industriales y SGCR</td><td class="bad">No (Pull Request<span class="gl">ⁱ</span>)</td><td class="warn">Solo SGCR, con reglas</td><td class="bad">No</td><td class="bad">No</td></tr>
 <tr><td>Ferreira <i>et al.</i></td><td class="ok">Sí</td><td>No aplica</td><td class="ok">Guiones en Cypress</td><td class="bad">No</td></tr>
-<tr class="loom"><td><b>Loom</b></td><td class="ok">Sí, de Jira<span class="gl">&#160;ⓘ</span> o Markdown</td><td class="ok">Sí</td><td class="ok">Sí, Playwright<span class="gl">&#160;ⓘ</span></td><td class="ok">Sí, Cloud Run</td></tr>
+<tr class="loom"><td><b>Loom</b></td><td class="ok">Sí, de Jira<span class="gl">ⁱ</span> o Markdown</td><td class="ok">Sí</td><td class="ok">Sí, Playwright<span class="gl">ⁱ</span></td><td class="ok">Sí, Cloud Run</td></tr>
 </table>
 <div class="grow"></div>
 <div class="verdict"><div class="v ok"><span class="ic">✓</span><p>Loom es el único de la tabla que cubre los cuatro rasgos, de la HU al despliegue.</p></div></div>
-<p class="pie"><span class="gl">ⓘ</span> <b>HU</b> historia de usuario · <b>PR</b> Pull Request: cambio que se revisa antes de fusionarlo · <b>Jira</b> gestor del backlog y las HUs · <b>Playwright</b> automatiza el navegador</p>
+<p class="pie"><span class="gl">ⁱ</span> <b>HU</b> historia de usuario · <b>PR</b> Pull Request: cambio que se revisa antes de fusionarlo · <b>Jira</b> gestor del backlog y las HUs · <b>Playwright</b> automatiza el navegador</p>
 <div class="footer"><p>Loom · Defensa de tesis · Tabla 3.1 de la tesis, resumida</p><p class="num"></p></div>
 <aside>Los criterios se fijaron antes de llenar la tabla. Las celdas de otros trabajos dicen solo lo que sus fuentes afirman; «No descrito» significa que la fuente no lo dice. Lo más cercano: SGCR ancla la revisión en especificaciones escritas por personas, y Ferreira et al. generan guiones de aceptación desde historias de usuario. Loom combina los rasgos en un solo flujo. Términos de esta diapositiva: HU = Historia de usuario: un requerimiento escrito desde el punto de vista de quien usa el sistema, con sus criterios de aceptación. Pull Request = Pull Request: solicitud para integrar un cambio de código a la rama principal; ahí se revisa y se prueba antes de fusionarlo. Jira = Herramienta de Atlassian para gestionar el backlog y las historias de usuario. Playwright = Herramienta que automatiza el navegador; con ella corren las pruebas de humo.</aside>
 </section>

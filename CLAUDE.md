@@ -59,6 +59,23 @@ that `itz/tesis/` reports on. Its design decisions and skill specs live in `itz/
     heading (used for one subsection per paper in the state of the art). The current working version is recorded at the top
     of `03-pendientes-de-la-tesis.md`; director feedback lives in `05-observaciones-revision-*.md`.
     Only cite references verified against their source and listed in `referencias-candidatas.md`.
+  - `defensa/` — material for the thesis defense (oral exam). Everything said in it must come from the thesis; never
+    invent figures. Generated media (`*.mp3`, `*.wav`, `*.mp4`, `podcast/audio/`) stays out of git. edge-tts runs as a
+    module (`uv run --no-project --with edge-tts python ...`) because App Control blocks its .exe.
+    - `deck/` — the slide deck, published as a Claude Artifacts Slides artifact. Edit `slides_orig/`, run
+      `generar_deck.py` (adds the glossary footnotes and speaker notes into `project/`), check with `revisar_deck.py`
+      (Python from `loom/backend/.venv`, which has Playwright; it also writes PNGs to `render/`), then publish `project/`.
+      See `deck/README.md`.
+    - `video/` — the demo video (HyperFrames project; see its own `CLAUDE.md`). Captures must not show the GitHub user,
+      the GCP project URL/number, the email, or password hashes.
+    - `podcast/` — study companion published as one artifact page: `index.html` (six narrated episodes from
+      `episodio-N.md`, built by `generar_podcast.py`) and `ensayo.html` (rehearsal coach: each slide with a narrated
+      voice saying what to say, what to stress and what to avoid). The coach script is `ensayo.md` (one `## N · id ·
+      título · tiempo` block per slide with `MENSAJE/RESALTA/OJO/PASA/VOZ`; `VOZ` is written for speech: numbers in
+      words, «E uno ce»), built by `generar_ensayo.py [--sin-video | --solo-video]` from the deck's `render/` PNGs into
+      `audio/ensayo/`, `audio/ensayo.json` and a full MP4. Spoken-term fixes go in `PRONUNCIACION` in
+      `generar_podcast.py`. The MP4 takes ~19 min to encode.
+    - `preguntas-probables-del-jurado.md`, `estimacion-esfuerzo-humano.md`, `video-demo-diseno.md` — supporting notes.
 
 ## Working with this repository
 

@@ -52,7 +52,7 @@ G = [
     ('nocional', r'costo nocional', 'Lo que habría costado por API según informa el CLI; no es una factura: las corridas usaron una suscripción.'),
     ('CLI', r'\bCLI\b', 'Interfaz de línea de comandos: aquí, Claude Code ejecutado por Loom con una suscripción.'),
     ('API', r'\bAPI\b', 'Acceso programático al modelo, que se cobra por uso (tokens).'),
-    ('COCOMO', r'COCOMO II\.2000|COCOMO', 'Modelo de estimación de esfuerzo de software (Boehm, USC): persona-mes = 2.94 × (miles de líneas)^E × multiplicadores; 152 h por persona-mes.'),
+    ('COCOMO', r'COCOMO II\.2000|COCOMO II|COCOMO', 'Modelo de estimación de esfuerzo de software (Boehm, USC): persona-mes = 2.94 × (miles de líneas)^E × multiplicadores; 152 h por persona-mes.'),
     ('nominal', r'\(nominal\)', 'Factores del modelo en su valor medio: un equipo y un proyecto promedio.'),
     ('Wilcoxon', r'Wilcoxon', 'Prueba estadística no paramétrica para datos pareados: compara las dos condiciones sobre los mismos Pull Requests.'),
     ('Hevner', r'Hevner et al\.', 'Hevner, March, Park y Ram (2004), «Design science in information systems research», MIS Quarterly 28(1).'),
@@ -77,7 +77,7 @@ EXCLUIR = {'preguntas': {'PI1', 'PI2', 'PI3', 'PI4', 'PI5'}, 'metodologia': {'E1
 
 NOTAS = True
 ICONOS = True
-ICONO = '<span class="gl">&#160;ⓘ</span>'
+ICONO = '<span class="gl">ⁱ</span>'
 iconos = []
 SIN_ICONOS = {'glosario-1', 'glosario-2', 'portada', 'cierre'}
 def procesar(sid, texto):
@@ -206,7 +206,7 @@ for f in sorted(src.glob('*.html')):
         print(f.stem, 'sin ⓘ:', quitar)
     if mios:
         partes = [f'<b>{PIE[k][0]}</b> {PIE[k][1]}' for k in mios]
-        pie = '<p class="pie"><span class="gl">ⓘ</span> ' + ' · '.join(partes) + '</p>' + chr(10)
+        pie = '<p class="pie"><span class="gl">ⁱ</span> ' + ' · '.join(partes) + '</p>' + chr(10)
         largos[f.stem] = len(re.sub(r'<[^>]+>', '', pie))
         assert '<div class="footer">' in nuevo, f.stem
         nuevo = nuevo.replace('<div class="footer">', pie + '<div class="footer">', 1)
@@ -214,6 +214,8 @@ for f in sorted(src.glob('*.html')):
         if 'class="' in cab: cab2 = cab.replace('class="', 'class="con-pie ', 1)
         else: cab2 = cab.replace('<section', '<section class="con-pie"', 1)
         nuevo = nuevo.replace(cab, cab2, 1)
+    # Nota: dentro de <table> el visor descarta el color del span (ni .gl ni style en línea):
+    # ahí el ⓘ toma el color del texto de la celda. Probado el 2026-12-03.
     n = len(terminos)
     total += n
     (dst / f.name).write_text(nuevo, encoding='utf-8')

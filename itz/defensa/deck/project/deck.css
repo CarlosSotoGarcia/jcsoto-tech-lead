@@ -165,7 +165,8 @@ table.aire td { padding: 14px 10px; font-size: 28px; }
 table.aire th { padding: 10px; }
 
 /* Términos con definición en el glosario */
-.gl { color: var(--orange); }
+.gl { color: var(--orange); font-weight: 700; }
+.step.gate .gl, .step.key .gl { color: var(--paper); }
 .dark .gl { color: #f08a45; }
 .gloss { gap: 24px; }
 .gloss p { font-size: 26px; line-height: 1.35; }
