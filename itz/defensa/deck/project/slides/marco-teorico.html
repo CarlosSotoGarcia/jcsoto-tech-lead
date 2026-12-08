@@ -1,0 +1,21 @@
+<section class="con-pie" id="marco-teorico" data-transition="fade">
+<p class="kicker">CAPÍTULO 2 · MARCO TEÓRICO</p>
+<h2 style="margin-bottom:24px">Los conceptos en los que se apoya Loom</h2>
+<table style="font-size:23px">
+<tr class="head"><th style="width:7%">Ap.</th><th style="width:30%">Concepto</th><th>Qué es y para qué lo usa Loom</th></tr>
+<tr><td>2.1</td><td><b>Modelos de lenguaje (LLM)</b></td><td>Redes que predicen el siguiente fragmento de texto (<i>transformer</i>) [7]; son el motor de cada skill<span class="gl">ⁱ</span></td></tr>
+<tr><td>2.2</td><td><b>Agentes y uso de herramientas</b></td><td>El modelo alterna razonamiento y acción: lee, escribe y ejecuta [13]; así trabaja cada skill</td></tr>
+<tr><td>2.3</td><td><b>Generación de código</b></td><td>Se evalúa ejecutando pruebas; el código que parece correcto puede fallar [4]</td></tr>
+<tr><td>2.4</td><td><b>Historias de usuario y criterios</b></td><td>La necesidad de quien usa el sistema y sus condiciones de aceptación [18], [19]; la entrada del flujo</td></tr>
+<tr><td>2.5</td><td><b>Desarrollo dirigido por especificaciones</b></td><td>La especificación es la fuente de verdad [20]; Loom escribe una por HU<span class="gl">ⁱ</span></td></tr>
+<tr><td>2.6</td><td><b>Pruebas de software</b></td><td>Unitarias, de integración y de extremo a extremo; las pruebas de humo<span class="gl">ⁱ</span> se hacen con Playwright<span class="gl">ⁱ</span></td></tr>
+<tr><td>2.7</td><td><b>Revisión de código</b></td><td>Se apoya sobre todo en comprender el cambio [2], [26]; Loom revisa con la HU y la arquitectura</td></tr>
+<tr><td>2.8</td><td><b>Integración y entrega continuas</b></td><td>Cada cambio se verifica con una construcción automática; Loom espera el CI<span class="gl">ⁱ</span> y despliega</td></tr>
+<tr><td>2.9</td><td><b>Registros de decisión (ADR<span class="gl">ⁱ</span>)</b></td><td>Contexto, decisión y consecuencias en un documento breve [36]; así se registraron las decisiones de Loom</td></tr>
+<tr><td>2.10</td><td><b>Evaluación experimental</b></td><td>Estudio de caso y experimento controlado [37], [38]; base de las corridas y del experimento C</td></tr>
+</table>
+<div class="grow"></div>
+<p class="pie"><span class="gl">ⁱ</span> <b>Skill</b> instrucciones que el modelo sigue para una tarea · <b>HU</b> historia de usuario · <b>Pruebas de humo</b> guion de navegador contra la aplicación desplegada · <b>Playwright</b> automatiza el navegador · <b>CI</b> integración continua: GitHub compila y prueba cada PR · <b>ADR</b> registro de decisión de arquitectura</p>
+<div class="footer"><p>Loom · Defensa de tesis · Capítulo 2</p><p class="num"></p></div>
+<aside>Un minuto y medio, sin leer la tabla. Recorrerla en tres bloques: la IA (LLM, agentes y generación de código), la ingeniería de requisitos (HU, criterios y desarrollo dirigido por especificaciones) y la calidad (pruebas, revisión, CI/CD, ADR y evaluación experimental). La idea que une todo: Loom combina estas prácticas conocidas en un solo flujo con la HU como contexto común. Los números entre corchetes son los de la lista de referencias de la tesis. Términos de esta diapositiva: skill = Instrucciones empaquetadas que el modelo sigue para una tarea: especificar, generar casos de prueba, generar código, revisar, probar…. HU = Historia de usuario: un requerimiento escrito desde el punto de vista de quien usa el sistema, con sus criterios de aceptación. pruebas de humo = Pruebas contra la aplicación ya desplegada: Loom escribe y ejecuta un guion de navegador (Playwright) por cada caso de prueba. Playwright = Herramienta que automatiza el navegador; con ella corren las pruebas de humo. CI = Integración continua: GitHub compila y corre las pruebas de cada Pull Request; Loom no fusiona si no está en verde. ADR = Registro de decisión de arquitectura: un documento numerado por decisión, que no se edita después; un cambio de decisión genera otro.</aside>
+</section>

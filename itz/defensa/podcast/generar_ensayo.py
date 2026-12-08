@@ -79,7 +79,7 @@ def video(slides):
         parte = DESTINO / f"{n}.mp4"
         ffmpeg("-loop", "1", "-framerate", "5", "-i", str(DESTINO / f"{n}.jpg"), "-i", str(DESTINO / f"{n}.mp3"),
                "-af", f"apad=pad_dur={COLA_S}", "-c:v", "libx264", "-tune", "stillimage", "-pix_fmt", "yuv420p",
-               "-vf", "scale=1280:720", "-r", "5", "-c:a", "aac", "-b:a", "96k", "-ar", "24000", "-ac", "1",
+               "-vf", "scale=1280:720", "-r", "5", "-c:a", "aac", "-b:a", "80k", "-ar", "24000", "-ac", "1",
                "-t", f"{s['dur'] + COLA_S:.2f}", str(parte))
         partes.append(parte)
     lista = DESTINO / "lista.txt"

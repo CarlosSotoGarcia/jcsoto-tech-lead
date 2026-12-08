@@ -15,17 +15,22 @@
   "cover": "portada",
   "order": [
     "portada",
+    "indice",
     "problema",
     "pregunta",
     "preguntas",
-    "enfoque",
     "objetivo",
+    "justificacion",
+    "alcances",
+    "marco-teorico",
     "estado-arte",
+    "enfoque",
+    "metodologia",
     "propuesta",
     "skills",
     "plataforma",
-    "metodologia",
     "demo-video",
+    "resultados",
     "e1c",
     "e3c",
     "comparacion",
@@ -37,38 +42,52 @@
     "pi3-generalizacion",
     "respuestas",
     "objetivos",
-    "esfuerzo-humano",
     "recomendaciones",
     "trabajo-futuro",
-    "preguntas-abiertas",
+    "referencias-1",
+    "referencias-2",
     "cierre",
+    "esfuerzo-humano",
+    "preguntas-abiertas",
     "glosario-1",
     "glosario-2"
   ],
   "sections": {
-    "s1": {
-      "description": "Portada y planteamiento: el problema, las preguntas de investigación, el enfoque y el objetivo.",
+    "s0": {
+      "description": "Portada e índice de la presentación.",
       "start": "portada"
     },
+    "s1": {
+      "description": "Capítulo 1. Planteamiento del problema: problema, preguntas, objetivo, justificación, alcances y limitaciones.",
+      "start": "problema"
+    },
     "s2": {
-      "description": "Lo que existe y lo que propone Loom: estado del arte, flujo con contexto, skills y plataforma.",
-      "start": "estado-arte"
+      "description": "Capítulo 2. Marco teórico.",
+      "start": "marco-teorico"
     },
     "s3": {
-      "description": "Cómo se validó y la demo en video.",
-      "start": "metodologia"
+      "description": "Capítulo 3. Estado del arte.",
+      "start": "estado-arte"
     },
     "s4": {
-      "description": "Resultados de las dos corridas piloto y del experimento de control.",
-      "start": "e1c"
+      "description": "Capítulo 4. Metodología: diseño de la investigación y sistema implementado, con la demo en video.",
+      "start": "enfoque"
     },
     "s5": {
-      "description": "Respuestas, esfuerzo humano equivalente, recomendaciones, trabajo futuro, preguntas abiertas y cierre.",
-      "start": "respuestas"
+      "description": "Capítulo 5. Resultados: pruebas ejecutadas, las dos corridas, la comparación y los resultados por pregunta.",
+      "start": "resultados"
     },
     "s6": {
-      "description": "Apéndice: glosario de los términos marcados con ⓘ.",
-      "start": "glosario-1"
+      "description": "Capítulo 6. Conclusiones y recomendaciones: respuestas, objetivos, recomendaciones y trabajo futuro.",
+      "start": "respuestas"
+    },
+    "s7": {
+      "description": "Referencias y cierre.",
+      "start": "referencias-1"
+    },
+    "s8": {
+      "description": "Respaldo: esfuerzo humano estimado, preguntas abiertas y glosario de los términos marcados con ⁱ.",
+      "start": "esfuerzo-humano"
     }
   },
   "faces": {

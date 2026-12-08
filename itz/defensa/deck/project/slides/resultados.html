@@ -1,0 +1,29 @@
+<section class="con-pie" id="resultados" data-transition="fade">
+<p class="kicker">CAPÍTULO 5 · RESULTADOS</p>
+<h2>Tres pruebas ejecutadas; de ahí salen los resultados de cada pregunta</h2>
+<div class="row grow" style="gap:48px; align-items:flex-start">
+<div class="col" style="flex:1; gap:20px">
+<p class="tag" style="font-family:'Space Grotesk',sans-serif; font-weight:600; color:var(--orange)">5.1 Pruebas</p>
+<table style="font-size:24px">
+<tr class="head"><th style="width:26%">Prueba</th><th>Qué se hizo</th></tr>
+<tr><td><b>E1c<span class="gl">ⁱ</span></b></td><td class="ok">Ciclo completo en P1 (inventarios), 21 de septiembre</td></tr>
+<tr><td><b>E3c</b></td><td class="ok">Ciclo completo en P2 (agenda de taller), 26 y 27 de septiembre</td></tr>
+<tr><td><b>Exp. C</b></td><td class="ok">Los 29 Pull Requests revisados con contexto y solo con el <i>diff</i></td></tr>
+<tr><td><b>E1 a E4</b></td><td class="warn">Por API: configurados, no ejecutados (saldo y facturación)</td></tr>
+</table>
+</div>
+<div class="col" style="flex:1; gap:16px">
+<p class="tag" style="font-family:'Space Grotesk',sans-serif; font-weight:600; color:var(--orange)">5.2 Resultados, en este orden</p>
+<p><span class="chip ok">E1c</span> Primer proyecto, de punta a punta</p>
+<p><span class="chip ok">E3c</span> Segundo proyecto, otro dominio y otro stack</p>
+<p><span class="chip">E1c · E3c</span> Comparación de las dos corridas</p>
+<p><span class="chip ok">PI1<span class="gl">ⁱ</span></span> Cobertura de los criterios de aceptación</p>
+<p><span class="chip ok">PI2<span class="gl">ⁱ</span></span> Experimento de control de la revisión</p>
+<p><span class="chip ok">PI5<span class="gl">ⁱ</span></span> Lo que solo aparece al ejecutar</p>
+<p><span class="chip ok">PI3<span class="gl">ⁱ</span></span> Generalización</p>
+</div>
+</div>
+<p class="pie"><span class="gl">ⁱ</span> <b>E1c</b> corrida del proyecto de inventarios (Java y Angular) · <b>PI1</b> ¿los casos cubren los criterios de la HU? · <b>PI2</b> ¿la revisión con contexto supera a la de solo el <i>diff</i>? · <b>PI5</b> ¿qué defectos solo aparecen al ejecutar? · <b>PI3</b> ¿el flujo sirve en otro dominio sin cambiar skills?</p>
+<div class="footer"><p>Loom · Defensa de tesis · Apartados 5.1 y 5.2</p><p class="num"></p></div>
+<aside>Cuarenta y cinco segundos. Es el punto de partida de los resultados: primero qué se ejecutó (dos corridas completas con el CLI de Claude y un experimento de control) y qué no (los escenarios por API, por saldo y facturación; por eso PI4 queda sin respuesta). Luego anunciar el orden: las dos corridas, su comparación y después los resultados por pregunta. Términos de esta diapositiva: E1c = Corrida completa del proyecto P1, control de inventarios (Java con Spring Boot y Angular), 21 de septiembre de 2026. E3c = Corrida completa del proyecto P2, agenda de un taller mecánico (Node con NestJS y React), 26 y 27 de septiembre de 2026. Pull Requests = Pull Request: solicitud para integrar un cambio de código a la rama principal; ahí se revisa y se prueba antes de fusionarlo. diff = Solo las líneas que cambió el Pull Request, sin la historia de usuario, sus casos de prueba ni la arquitectura. API = Acceso programático al modelo, que se cobra por uso (tokens). stack = Conjunto de lenguajes y frameworks de la aplicación; por ejemplo, Java con Spring Boot y Angular. PI1 = Pregunta 1: ¿en qué medida los casos de prueba generados cubren los criterios de aceptación de la HU?. PI2 = Pregunta 2: ¿la revisión con la HU, sus casos y la arquitectura da observaciones más relevantes que solo con el diff?. PI5 = Pregunta 5 (exploratoria): ¿qué defectos superan la revisión y la compilación y solo aparecen al ejecutar?. PI3 = Pregunta 3: ¿el mismo flujo completa el ciclo en dominios distintos cambiando la configuración y no las skills?.</aside>
+</section>

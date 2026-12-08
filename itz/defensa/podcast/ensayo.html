@@ -11,7 +11,7 @@
    IDEA: la diapositiva en grande como en la sala, y junto a ella la tarjeta del apuntador.
    PICTURE: la diapositiva proyectada con su número enorme y la tarjeta de lo que hay que decir.
    COLOUR and TYPE: los del deck y del podcast: tinta #14171f, papel #f4f0e8, naranja #d9661f; Space Grotesk + Inter.
-   LAYOUT: banda de tinta con la diapositiva y la tarjeta; debajo, las 30 miniaturas y el texto de la voz. */
+   LAYOUT: banda de tinta con la diapositiva y la tarjeta; debajo, las 37 miniaturas y el texto de la voz. */
 :root{color-scheme:light dark;
   --bg:light-dark(#f4f0e8,#14171f);--card:light-dark(#e7e0d2,#1e2433);--ink:light-dark(#14171f,#f4f0e8);
   --muted:light-dark(#5d6371,#aab0bd);--line:light-dark(#cfc6b4,#2d3446);--or:#d9661f;--or2:light-dark(#b5521a,#f08a45)}
@@ -85,13 +85,13 @@ button:hover{background:#3a4358}button:focus-visible,a:focus-visible,input:focus
     <nav class="nav" aria-label="Secciones"><a href="index.html">Podcast</a><a href="ensayo.html" aria-current="page">Ensayo por diapositiva</a></nav>
     <p class="kick">Loom · Defensa de tesis · Entrenador</p>
     <h1>Qué decir en cada diapositiva</h1>
-    <p class="lead">Las 30 diapositivas del deck, en orden. En cada una, una voz te dice tu mensaje, qué resaltar y qué cuidar, y pasa sola a la siguiente, como un video. Con el modo práctica, primero lo dices tú y luego lo compruebas.</p>
+    <p class="lead">Las 37 diapositivas del deck, en el orden de la tesis; las cuatro últimas son de respaldo. En cada una, una voz te dice tu mensaje, qué resaltar y qué cuidar, y pasa sola a la siguiente, como un video. Con el modo práctica, primero lo dices tú y luego lo compruebas.</p>
     <div class="stage">
       <div class="screen">
         <div class="slide"><img id="img" alt=""></div>
         <div>
           <div class="bar" id="bar" role="slider" aria-label="Avance de la diapositiva" tabindex="0"><div class="fill" id="fill"></div></div>
-          <div class="times"><span id="cur">0:00</span><span class="badge" id="badge">1 / 30</span><span id="tot">0:00</span></div>
+          <div class="times"><span id="cur">0:00</span><span class="badge" id="badge">1 / 37</span><span id="tot">0:00</span></div>
         </div>
         <div class="ctl">
           <button id="prev" aria-label="Diapositiva anterior">⏮</button>
@@ -103,7 +103,7 @@ button:hover{background:#3a4358}button:focus-visible,a:focus-visible,input:focus
         <div class="opts">
           <label><input type="checkbox" id="auto" checked> Pasar sola a la siguiente</label>
           <label><input type="checkbox" id="practice"> Modo práctica: primero lo digo yo</label>
-          <a class="dl" href="audio/ensayo-por-diapositiva.mp4" download>Descargar el video (MP4, 28 min)</a>
+          <a class="dl" href="audio/ensayo-por-diapositiva.mp4" download>Descargar el video (MP4, 34 min)</a>
         </div>
       </div>
       <article class="coach" id="coach" aria-live="polite">
@@ -121,7 +121,7 @@ button:hover{background:#3a4358}button:focus-visible,a:focus-visible,input:focus
   <div class="wrap cols">
     <div><h3>Lo que dice el entrenador</h3><p class="voz" id="voz"></p>
       <p class="hint">Teclado: espacio reproduce o pausa; flechas izquierda y derecha cambian de diapositiva; R repite.</p></div>
-    <div><h3 id="gh">Las 30 diapositivas</h3><div class="grid" id="grid"></div></div>
+    <div><h3 id="gh">Las 37 diapositivas</h3><div class="grid" id="grid"></div></div>
   </div>
 </section>
 <audio id="au" preload="auto"></audio>

@@ -79,7 +79,7 @@ NOTAS = True
 ICONOS = True
 ICONO = '<span class="gl">ⁱ</span>'
 iconos = []
-SIN_ICONOS = {'glosario-1', 'glosario-2', 'portada', 'cierre'}
+SIN_ICONOS = {'glosario-1', 'glosario-2', 'portada', 'cierre', 'indice', 'referencias-1', 'referencias-2'}
 def procesar(sid, texto):
     global terminos
     terminos = []
