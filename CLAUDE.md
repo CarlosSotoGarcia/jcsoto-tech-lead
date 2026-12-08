@@ -74,7 +74,10 @@ that `itz/tesis/` reports on. Its design decisions and skill specs live in `itz/
       título · tiempo` block per slide with `MENSAJE/RESALTA/OJO/PASA/VOZ`; `VOZ` is written for speech: numbers in
       words, «E uno ce»), built by `generar_ensayo.py [--sin-video | --solo-video]` from the deck's `render/` PNGs into
       `audio/ensayo/`, `audio/ensayo.json` and a full MP4. Spoken-term fixes go in `PRONUNCIACION` in
-      `generar_podcast.py`. The MP4 takes ~19 min to encode.
+      `generar_podcast.py`. The MP4 takes ~19 min to encode. `discurso.html` is the model speech: the exact first-person
+      words for each slide (`discurso.md`, one `## N · id · título · tiempo` block, paragraphs, `(…)` lines are stage
+      directions shown but not spoken), built by `generar_discurso.py` sentence by sentence so the page highlights the
+      sentence being said; speech-only spellings go in its `DICHO`. Artifact files must stay under 32 MiB each.
     - `preguntas-probables-del-jurado.md`, `estimacion-esfuerzo-humano.md`, `video-demo-diseno.md` — supporting notes.
 
 ## Working with this repository

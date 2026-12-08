@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discurso modelo por diapositiva · Loom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: el propio presentador, en primera persona, frente al jurado.
+   IDEA: la diapositiva proyectada y, debajo, la frase que se está diciendo; al lado, el discurso completo como apuntador.
+   COLOUR and TYPE: los del deck, el podcast y el ensayo: tinta #14171f, papel #f4f0e8, naranja #d9661f; Space Grotesk + Inter.
+   LAYOUT: banda de tinta con la diapositiva, el subtítulo y el apuntador; debajo, las 37 miniaturas. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f4f0e8,#14171f);--card:light-dark(#e7e0d2,#1e2433);--ink:light-dark(#14171f,#f4f0e8);
+  --muted:light-dark(#5d6371,#aab0bd);--or:#d9661f;--or2:light-dark(#b5521a,#f08a45)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:'Space Grotesk',Inter,sans-serif}
+.band{padding:clamp(24px,3.5vw,48px) max(4vw,16px)}
+.wrap{max-width:1440px;margin:0 auto}
+.top{background:#14171f;color:#f4f0e8}
+.nav{display:flex;gap:6px;margin-bottom:22px;flex-wrap:wrap}
+.nav a{color:#aab0bd;text-decoration:none;font:600 15px/1 'Space Grotesk',sans-serif;padding:10px 16px;border-radius:999px;background:#1e2433}
+.nav a:hover{color:#f4f0e8}.nav a[aria-current=page]{background:#f4f0e8;color:#14171f}
+.kick{color:#f08a45;font:600 15px/1.2 'Space Grotesk',sans-serif;margin:0 0 8px}
+h1{font-size:clamp(30px,4vw,48px);line-height:1.05;margin:0 0 10px;font-weight:600;text-wrap:balance}
+.lead{color:#aab0bd;max-width:72ch;margin:0 0 24px}
+.stage{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(320px,1fr);gap:24px;align-items:start}
+.screen{background:#1e2433;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:14px}
+.slide{aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#0d0f15}
+.slide img{width:100%;height:100%;object-fit:contain;display:block}
+.sub{min-height:4.2em;margin:0;padding:12px 16px;border-radius:10px;background:#0d0f15;color:#f4f0e8;
+  font:500 clamp(17px,1.5vw,21px)/1.4 'Space Grotesk',sans-serif;text-wrap:pretty}
+.sub.nota{color:#f08a45;font-style:italic}
+.badge{color:#f4f0e8;font:600 14px/1.55 'Space Grotesk',sans-serif}
+.bar{position:relative;height:10px;background:#2d3446;border-radius:5px;cursor:pointer;touch-action:none}
+.bar .fill{position:absolute;inset:0 auto 0 0;background:#d9661f;border-radius:5px;width:0}
+.times{display:flex;justify-content:space-between;color:#aab0bd;font-size:14px;font-variant-numeric:tabular-nums;margin-top:6px}
+.ctl{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+button{font:600 15px/1 Inter,sans-serif;border:0;border-radius:999px;cursor:pointer;color:inherit;background:#2d3446;padding:12px 16px}
+button:hover{background:#3a4358}button:focus-visible,a:focus-visible,input:focus-visible,.o:focus-visible{outline:3px solid #f08a45;outline-offset:2px}
+.play{background:#d9661f;color:#14171f;width:58px;height:58px;padding:0;font-size:20px;display:grid;place-items:center}
+.play:hover{background:#f08a45}
+.speed{display:flex;gap:6px;margin-inline-start:auto}
+.speed button{padding:10px 12px}
+.speed button[aria-pressed=true]{background:#f4f0e8;color:#14171f}
+.opts{display:flex;gap:18px;flex-wrap:wrap;color:#aab0bd;font-size:14px}
+.opts label{display:flex;gap:8px;align-items:center;cursor:pointer}
+.opts .dl{color:#f08a45;margin-inline-start:auto}
+.prompter{background:#f4f0e8;color:#14171f;border-radius:16px;padding:24px;position:relative;display:flex;flex-direction:column;gap:14px;max-height:min(86vh,860px)}
+.ch{display:flex;gap:16px;align-items:flex-end}
+.num{font-size:clamp(64px,7vw,96px);line-height:.8;font-weight:700;color:#d9661f}
+.ch h2{font-size:clamp(20px,2vw,26px);line-height:1.15;margin:0;font-weight:600;text-wrap:balance}
+.chip{display:inline-block;margin-top:8px;font:600 13px/1 Inter,sans-serif;padding:6px 10px;border-radius:999px;background:#14171f;color:#f4f0e8}
+.chip.warn{background:#d9661f;color:#14171f}
+.lbl{font:600 13px/1 'Space Grotesk',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#5d6371;margin:0}
+.texto{overflow-y:auto;padding-right:6px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth}
+.texto p{margin:0;font-size:17px;line-height:1.55}
+.texto p.nota{font-style:italic;color:#b5521a;font-size:15px}
+.o{border-radius:4px;cursor:pointer;transition:background .2s,color .2s}
+.o:hover{background:#e7e0d2}
+.o.ya{color:#5d6371}
+.o.ahora{background:#f6d9c3;color:#14171f;box-shadow:0 0 0 3px #f6d9c3}
+.veil{position:absolute;inset:0;border-radius:16px;background:#e7e0d2;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:28px;text-align:center}
+.veil p{margin:0;max-width:34ch;color:#3b404c}
+.veil button{background:#d9661f;color:#14171f}
+.prompter.hidden .veil{display:flex}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.th{background:var(--card);border-radius:12px;padding:6px;text-align:start;display:flex;flex-direction:column;gap:6px;color:var(--ink)}
+.th img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:7px;display:block}
+.th span{font-size:13px;line-height:1.3;padding:0 4px 4px;display:flex;gap:6px}
+.th b{flex:none;font-family:'Space Grotesk',sans-serif;color:var(--muted)}
+.th.done b::after{content:" ✓";color:var(--or2)}
+.th[aria-current=true]{outline:3px solid var(--or)}
+.sec h3{font-size:24px;margin:0 0 14px;font-weight:600}
+.hint{color:var(--muted);font-size:14px;margin:14px 0 0}
+.err{background:#3a2a20;color:#f4f0e8;padding:12px 14px;border-radius:12px}
+@media(max-width:1000px){.stage{grid-template-columns:1fr}.prompter{max-height:none}}
+@media(max-width:600px){.speed{margin-inline-start:0;width:100%}.speed button{flex:1}.ctl>button{padding:10px}.prompter{padding:18px}.screen{padding:10px}}
+</style>
+</head>
+<body>
+<section class="band top">
+  <div class="wrap">
+    <nav class="nav" aria-label="Secciones"><a href="index.html">Podcast</a><a href="ensayo.html">Ensayo con entrenador</a><a href="discurso.html" aria-current="page">Discurso modelo</a></nav>
+    <p class="kick">Loom · Defensa de tesis · Discurso modelo</p>
+    <h1>Lo que dices en cada diapositiva</h1>
+    <p class="lead">El discurso completo, en primera persona, sobre las 37 diapositivas del deck. La voz lo dice tal como lo dirías frente al jurado; debajo de la diapositiva va la frase que se está diciendo, y al lado, todo el texto para seguirlo. Da clic en una frase para ir a ella. Con el modo práctica, primero lo dices tú y luego escuchas el modelo. Las cuatro últimas son de respaldo.</p>
+    <div class="stage">
+      <div class="screen">
+        <div class="slide"><img id="img" alt=""></div>
+        <p class="sub" id="sub" aria-live="off"></p>
+        <div>
+          <div class="bar" id="bar" role="slider" aria-label="Avance de la diapositiva" tabindex="0"><div class="fill" id="fill"></div></div>
+          <div class="times"><span id="cur">0:00</span><span class="badge" id="badge">1 / 37</span><span id="tot">0:00</span></div>
+        </div>
+        <div class="ctl">
+          <button id="prev" aria-label="Diapositiva anterior">⏮</button>
+          <button class="play" id="play" aria-label="Reproducir">▶</button>
+          <button id="next" aria-label="Diapositiva siguiente">⏭</button>
+          <button id="again" aria-label="Repetir esta diapositiva">↺ Repetir</button>
+          <div class="speed" id="speed" role="group" aria-label="Velocidad"></div>
+        </div>
+        <div class="opts">
+          <label><input type="checkbox" id="auto" checked> Pasar sola a la siguiente</label>
+          <label><input type="checkbox" id="practice"> Modo práctica: primero lo digo yo</label>
+          <a class="dl" href="audio/discurso-por-diapositiva.mp4" download>Descargar el video (MP4)</a>
+        </div>
+      </div>
+      <article class="prompter" id="prompter">
+        <div class="ch"><div class="num" id="n">1</div><div><h2 id="t">Cargando…</h2><span class="chip" id="time"></span></div></div>
+        <p class="lbl">Lo que dices</p>
+        <div class="texto" id="texto"></div>
+        <div class="veil"><p><b>Tu turno.</b> Mira la diapositiva y di en voz alta lo que presentarías. Luego escucha el modelo y compáralo.</p><button id="reveal">Ya lo dije: escuchar el modelo</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="band sec">
+  <div class="wrap">
+    <h3 id="gh">Las 37 diapositivas</h3><div class="grid" id="grid"></div>
+    <p class="hint">Teclado: espacio reproduce o pausa; flechas izquierda y derecha cambian de diapositiva; R repite.</p>
+  </div>
+</section>
+<audio id="au" preload="auto"></audio>
+<script>
+const $=id=>document.getElementById(id), au=$('au');
+const VEL=[1,1.25,1.5,1.75];
+let S=[],cur=0,O=[],act=-1;
+const store={get(k){try{return JSON.parse(localStorage.getItem('loom-dis-'+k))}catch(e){return null}},
+  set(k,v){try{localStorage.setItem('loom-dis-'+k,JSON.stringify(v))}catch(e){}}};
+const fmt=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function renderGrid(){
+  const done=store.get('done')||{};
+  $('grid').innerHTML=S.map((s,i)=>`<button class="th ${done[s.n]?'done':''}" data-i="${i}" ${i===cur?'aria-current="true"':''}>
+    <img src="${s.img}" alt="" loading="lazy"><span><b>${s.n}</b>${esc(s.titulo)}</span></button>`).join('');
+  $('grid').querySelectorAll('.th').forEach(b=>b.onclick=()=>{go(+b.dataset.i,true);scrollTo({top:0,behavior:'smooth'})});
+  $('gh').textContent=`Las ${S.length} diapositivas · ${Object.keys(done).length} repasadas`;
+}
+function renderTexto(s){
+  O=[];
+  $('texto').innerHTML=s.parrafos.map(p=>{
+    if(p.nota)return `<p class="nota">(${esc(p.nota)})</p>`;
+    return '<p>'+p.oraciones.map(o=>{O.push(o);return `<span class="o" tabindex="0" data-k="${O.length-1}">${esc(o.t)}</span>`}).join(' ')+'</p>';
+  }).join('');
+  $('texto').querySelectorAll('.o').forEach(el=>{
+    const ir=()=>{au.currentTime=O[+el.dataset.k].ini+.01;if($('prompter').classList.contains('hidden'))$('prompter').classList.remove('hidden');playNow()};
+    el.onclick=ir;el.onkeydown=ev=>{if(ev.key==='Enter'){ev.preventDefault();ir()}};
+  });
+  act=-1;mark(0);
+}
+function mark(t){
+  let k=-1;for(let i=0;i<O.length;i++){if(t>=O[i].ini-.05)k=i;else break}
+  if(k===act)return;act=k;
+  $('texto').querySelectorAll('.o').forEach((el,i)=>{el.classList.toggle('ahora',i===k);el.classList.toggle('ya',i<k)});
+  const nota=S[cur].parrafos.find(p=>p.nota);
+  if(k>=0){$('sub').textContent=O[k].t;$('sub').className='sub'}
+  else{$('sub').textContent=nota&&S[cur].parrafos[0].nota?'('+nota.nota+')':(O[0]?O[0].t:'');$('sub').className='sub'+(nota&&S[cur].parrafos[0].nota?' nota':'')}
+  const el=$('texto').querySelector('.o.ahora');
+  if(el){const c=$('texto'),top=el.offsetTop-c.offsetTop;if(top<c.scrollTop+20||top>c.scrollTop+c.clientHeight-80)c.scrollTop=top-c.clientHeight/3}
+}
+function go(i,play){
+  cur=i;const s=S[i];store.set('i',i);history.replaceState(null,'','#d'+s.n);
+  $('img').src=s.img;$('img').alt=`Diapositiva ${s.n}: ${s.titulo}`;
+  $('badge').textContent=`${s.n} / ${S.length}`;
+  $('n').textContent=s.n;$('t').textContent=s.titulo;
+  $('time').textContent=s.tiempo;$('time').className='chip'+(/no recortar|respaldo/.test(s.tiempo)?' warn':'');
+  $('texto').scrollTop=0;renderTexto(s);
+  $('tot').textContent=fmt(s.dur);$('fill').style.width='0';$('cur').textContent='0:00';
+  au.src=s.audio;au.playbackRate=store.get('vel')||1;
+  const practice=$('practice').checked;
+  $('prompter').classList.toggle('hidden',practice);
+  renderGrid();
+  if(play&&!practice)playNow();
+  const nx=S[i+1];if(nx){const im=new Image();im.src=nx.img}
+}
+function playNow(){const p=au.play();if(p)p.catch(()=>{})}
+au.ontimeupdate=()=>{const d=au.duration||S[cur].dur;$('fill').style.width=(au.currentTime/d*100)+'%';$('cur').textContent=fmt(au.currentTime);mark(au.currentTime)};
+au.onplay=()=>{$('play').textContent='❚❚';$('play').setAttribute('aria-label','Pausar')};
+au.onpause=()=>{$('play').textContent='▶';$('play').setAttribute('aria-label','Reproducir')};
+au.onended=()=>{const d=store.get('done')||{};d[S[cur].n]=1;store.set('done',d);
+  if($('auto').checked&&cur<S.length-1)setTimeout(()=>{if(au.ended)go(cur+1,true)},900);else renderGrid()};
+au.onerror=()=>{$('sub').innerHTML='<span class="err">No se pudo cargar el audio de esta diapositiva.</span>'};
+$('play').onclick=()=>{if($('prompter').classList.contains('hidden'))return $('reveal').click();au.paused?playNow():au.pause()};
+$('prev').onclick=()=>{if(cur>0)go(cur-1,!au.paused)};
+$('next').onclick=()=>{if(cur<S.length-1)go(cur+1,!au.paused)};
+$('again').onclick=()=>{au.currentTime=0;playNow()};
+$('reveal').onclick=()=>{$('prompter').classList.remove('hidden');playNow()};
+$('practice').onchange=()=>{store.set('practice',$('practice').checked);au.pause();$('prompter').classList.toggle('hidden',$('practice').checked)};
+$('auto').onchange=()=>store.set('auto',$('auto').checked);
+$('speed').innerHTML=VEL.map(v=>`<button data-v="${v}">${v}×</button>`).join('');
+function markSpeed(){$('speed').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===au.playbackRate))}
+$('speed').querySelectorAll('button').forEach(b=>b.onclick=()=>{au.playbackRate=+b.dataset.v;store.set('vel',au.playbackRate);markSpeed()});
+au.onratechange=markSpeed;
+function seekAt(x){const r=$('bar').getBoundingClientRect();au.currentTime=Math.min(1,Math.max(0,(x-r.left)/r.width))*(au.duration||S[cur].dur);mark(au.currentTime)}
+$('bar').onpointerdown=ev=>{seekAt(ev.clientX);$('bar').setPointerCapture(ev.pointerId);$('bar').onpointermove=m=>seekAt(m.clientX)};
+$('bar').onpointerup=()=>{$('bar').onpointermove=null};
+$('bar').onkeydown=ev=>{if(ev.key==='ArrowRight'){ev.stopPropagation();au.currentTime+=5}if(ev.key==='ArrowLeft'){ev.stopPropagation();au.currentTime-=5}};
+document.addEventListener('keydown',ev=>{if(ev.target.closest('input,[role=slider]'))return;
+  // Sobre un botón, enlace o frase, espacio y Enter conservan su acción propia; las flechas y R sí se atienden.
+  const propio=ev.target.closest('button,a,.o')&&(ev.code==='Space'||ev.key==='Enter');
+  if(ev.code==='Space'&&!propio){ev.preventDefault();$('play').click()}
+  if(propio)return;
+  if(ev.key==='ArrowRight')$('next').click();if(ev.key==='ArrowLeft')$('prev').click();
+  if(ev.key==='r'||ev.key==='R')$('again').click()});
+const fromHash=()=>{const m=/^#d(\d+)$/.exec(location.hash);return m?S.findIndex(s=>s.n===+m[1]):-1};
+addEventListener('hashchange',()=>{const i=fromHash();if(i>=0&&i!==cur)go(i,false)});
+$('practice').checked=!!store.get('practice');if(store.get('auto')===false)$('auto').checked=false;
+fetch('audio/discurso.json').then(r=>r.json()).then(d=>{S=d;const h=fromHash();
+  go(h>=0?h:Math.min(store.get('i')||0,S.length-1),false);markSpeed()})
+ .catch(()=>{$('t').textContent='No se pudo cargar el discurso.'});
+</script>
+</body>
+</html>
