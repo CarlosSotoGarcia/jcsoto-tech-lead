@@ -1,12 +1,12 @@
 <section id="pi5-ejecucion" class="dark" data-transition="fade">
-<p class="kicker">CAPÍTULO 5 · RESULTADOS · PI5 · LO QUE SOLO APARECE AL EJECUTAR</p>
-<h2>Defectos que la revisión y la compilación no vieron aparecieron en el CI y en las pruebas de humo</h2>
+<p class="kicker">CAPÍTULO 5 · RESULTADOS</p>
+<h2>PI5: defectos detectados solo al ejecutar</h2>
 <div class="cards c3 grow">
-<div class="card bad in" style="--i:0"><p class="tag">E1c</p><h3>La bitácora de auditoría</h3><p>Los dos fallos de las pruebas de humo pedían una bitácora visible para el administrador. No apareció en ninguna de las 66 observaciones de sus 12 revisiones.</p></div>
-<div class="card bad in" style="--i:1"><p class="tag">E3c</p><h3>Nueve omisiones</h3><p>Las pruebas de humo contra la aplicación desplegada encontraron nueve omisiones, entre ellas otra vez la auditoría del administrador.</p></div>
-<div class="card bad in" style="--i:2"><p class="tag">Integración continua</p><h3>Dos paquetes detenidos</h3><p>En E3c el CI detuvo dos paquetes con pruebas en rojo; uno de ellos lo había aprobado la revisión.</p></div>
+<div class="card bad in" style="--i:0"><p class="tag">E1c</p><h3>La bitácora de auditoría</h3><p>Los dos fallos de las pruebas de humo correspondían a una bitácora visible para el administrador, ausente en las 66 observaciones de sus 12 revisiones.</p></div>
+<div class="card bad in" style="--i:1"><p class="tag">E3c</p><h3>Nueve omisiones</h3><p>Las pruebas de humo contra la aplicación desplegada detectaron nueve omisiones, entre ellas, de nuevo, la auditoría del administrador.</p></div>
+<div class="card bad in" style="--i:2"><p class="tag">Integración continua</p><h3>Dos paquetes detenidos</h3><p>En E3c el CI detuvo dos paquetes con pruebas fallidas. La revisión había aprobado uno de ellos.</p></div>
 </div>
-<div class="verdict in" style="--i:3"><div class="v bad"><span class="ic">✗</span><p>La revisión de código, por sí sola, dejó pasar estos defectos.</p></div><div class="v ok"><span class="ic">✓</span><p>Las comprobaciones por ejecución los atraparon: Loom no fusiona con el CI distinto de verde y cierra cada HU con pruebas de humo.</p></div></div>
+<div class="verdict in" style="--i:3"><div class="v bad"><span class="ic">✗</span><p>La revisión de código no detectó estos defectos.</p></div><div class="v ok"><span class="ic">✓</span><p>Las comprobaciones por ejecución los detectaron: Loom no fusiona sin el CI en verde y cierra cada HU con pruebas de humo.</p></div></div>
 <div class="footer"><p>Loom · Defensa de tesis · Apartado 6.1.1</p><p class="num"></p></div>
 <aside>Este es el hallazgo más sólido del trabajo: las comprobaciones por ejecución son indispensables. Leer el código, aun con contexto, no sustituye compilarlo, probarlo y ejecutarlo en un ambiente desplegado.</aside>
 </section>

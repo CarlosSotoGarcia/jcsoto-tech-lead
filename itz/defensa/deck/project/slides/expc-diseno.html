@@ -1,15 +1,14 @@
-<section class="con-pie" id="expc-diseno" data-transition="fade">
-<p class="kicker">CAPÍTULO 5 · RESULTADOS · PI2<span class="gl">ⁱ</span> · EXPERIMENTO DE CONTROL</p>
-<h2>¿Revisa mejor el modelo cuando conoce la historia de usuario?</h2>
+<section id="expc-diseno" data-transition="fade">
+<p class="kicker">CAPÍTULO 5 · RESULTADOS</p>
+<h2>PI2: diseño del experimento de control</h2>
 <div class="row grow" style="gap:48px">
 <div class="col" style="width:640px; gap:22px">
-<div class="card"><p class="tag">29 Pull Requests × 2</p><p>Los de E1c<span class="gl">ⁱ</span> y E3c<span class="gl">ⁱ</span>, revisados de nuevo con el mismo modelo: una vez con la HU, sus casos y la arquitectura, y otra solo con el <i>diff</i><span class="gl">ⁱ</span>.</p></div>
+<div class="card"><p class="tag">29 Pull Requests × 2</p><p>Los de E1c y E3c, revisados nuevamente con el mismo modelo: una vez con la HU, sus casos y la arquitectura, y otra solo con el <i>diff</i>.</p></div>
 <div class="card"><p class="tag">177 observaciones</p><p>85 con contexto y 92 solo con el <i>diff</i>.</p></div>
-<div class="card"><p class="tag">Calificación a ciegas</p><p>Un segundo modelo las calificó sin saber la condición: relevante y correcta, relevante mal sustentada, ruido o falsa.</p></div>
+<div class="card"><p class="tag">Calificación a ciegas</p><p>Un segundo modelo las calificó sin conocer la condición: relevante y correcta, relevante mal sustentada, ruido o falsa.</p></div>
 </div>
 <div class="grow"><img src="/_blob/19848c10c955befe2f20d0ac9fefdb4d" alt="Pantalla de Loom con las observaciones de una revisión, agrupadas por criterios de aceptación y buenas prácticas" class="shot" style="width:1040px; height:640px"></div>
 </div>
-<p class="pie"><span class="gl">ⁱ</span> <b>PI2</b> ¿la revisión con contexto supera a la de solo el <i>diff</i>? · <b>E1c</b> corrida del proyecto de inventarios (Java y Angular) · <b>E3c</b> corrida del proyecto de agenda de taller (Node y React) · <b><i>diff</i></b> solo las líneas cambiadas, sin HU ni arquitectura</p>
 <div class="footer"><p>Loom · Defensa de tesis · Apartado 5.2.14</p><p class="num"></p></div>
 <aside>Revisor: claude-sonnet-5 fijado en las dos condiciones. Calificador: claude-opus-5-5, a ciegas, con la rúbrica de cuatro categorías. La primera ejecución con contexto se descartó porque tomó de la base de datos un paquete que ya traía las observaciones de la revisión original; se detectó antes de calificar. La captura muestra una revisión real de Loom: cada observación lleva severidad, archivo y fuente. Términos de esta diapositiva: PI2 = Pregunta 2: ¿la revisión con la HU, sus casos y la arquitectura da observaciones más relevantes que solo con el diff?. Pull Requests = Pull Request: solicitud para integrar un cambio de código a la rama principal; ahí se revisa y se prueba antes de fusionarlo. E1c = Corrida completa del proyecto P1, control de inventarios (Java con Spring Boot y Angular), 21 de septiembre de 2026. E3c = Corrida completa del proyecto P2, agenda de un taller mecánico (Node con NestJS y React), 26 y 27 de septiembre de 2026. HU = Historia de usuario: un requerimiento escrito desde el punto de vista de quien usa el sistema, con sus criterios de aceptación. diff = Solo las líneas que cambió el Pull Request, sin la historia de usuario, sus casos de prueba ni la arquitectura. Un segundo modelo = claude-opus-5-5: distinto del modelo revisor, pero de la misma familia (Claude). Por eso PI2 se reporta como preliminar.</aside>
 </section>

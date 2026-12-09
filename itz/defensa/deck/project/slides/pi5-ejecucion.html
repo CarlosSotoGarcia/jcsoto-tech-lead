@@ -1,13 +1,12 @@
-<section id="pi5-ejecucion" class="con-pie dark" data-transition="fade">
-<p class="kicker">CAPÍTULO 5 · RESULTADOS · PI5<span class="gl">ⁱ</span> · LO QUE SOLO APARECE AL EJECUTAR</p>
-<h2>Defectos que la revisión y la compilación no vieron aparecieron en el CI y en las pruebas de humo</h2>
+<section id="pi5-ejecucion" class="dark" data-transition="fade">
+<p class="kicker">CAPÍTULO 5 · RESULTADOS</p>
+<h2>PI5: defectos detectados solo al ejecutar</h2>
 <div class="cards c3 grow">
-<div class="card bad in" style="--i:0"><p class="tag">E1c<span class="gl">ⁱ</span></p><h3>La bitácora de auditoría</h3><p>Los dos fallos de las pruebas de humo<span class="gl">ⁱ</span> pedían una bitácora visible para el administrador. No apareció en ninguna de las 66 observaciones de sus 12 revisiones.</p></div>
-<div class="card bad in" style="--i:1"><p class="tag">E3c<span class="gl">ⁱ</span></p><h3>Nueve omisiones</h3><p>Las pruebas de humo contra la aplicación desplegada encontraron nueve omisiones, entre ellas otra vez la auditoría del administrador.</p></div>
-<div class="card bad in" style="--i:2"><p class="tag">Integración continua</p><h3>Dos paquetes detenidos</h3><p>En E3c el CI detuvo dos paquetes con pruebas en rojo; uno de ellos lo había aprobado la revisión.</p></div>
+<div class="card bad in" style="--i:0"><p class="tag">E1c</p><h3>La bitácora de auditoría</h3><p>Los dos fallos de las pruebas de humo correspondían a una bitácora visible para el administrador, ausente en las 66 observaciones de sus 12 revisiones.</p></div>
+<div class="card bad in" style="--i:1"><p class="tag">E3c</p><h3>Nueve omisiones</h3><p>Las pruebas de humo contra la aplicación desplegada detectaron nueve omisiones, entre ellas, de nuevo, la auditoría del administrador.</p></div>
+<div class="card bad in" style="--i:2"><p class="tag">Integración continua</p><h3>Dos paquetes detenidos</h3><p>En E3c el CI detuvo dos paquetes con pruebas fallidas. La revisión había aprobado uno de ellos.</p></div>
 </div>
-<div class="verdict in" style="--i:3"><div class="v bad"><span class="ic">✗</span><p>La revisión de código, por sí sola, dejó pasar estos defectos.</p></div><div class="v ok"><span class="ic">✓</span><p>Las comprobaciones por ejecución los atraparon: Loom no fusiona con el CI distinto de verde y cierra cada HU con pruebas de humo.</p></div></div>
-<p class="pie"><span class="gl">ⁱ</span> <b>PI5</b> ¿qué defectos solo aparecen al ejecutar? · <b>E1c</b> corrida del proyecto de inventarios (Java y Angular) · <b>Pruebas de humo</b> guion de navegador contra la aplicación desplegada · <b>E3c</b> corrida del proyecto de agenda de taller (Node y React)</p>
+<div class="verdict in" style="--i:3"><div class="v bad"><span class="ic">✗</span><p>La revisión de código no detectó estos defectos.</p></div><div class="v ok"><span class="ic">✓</span><p>Las comprobaciones por ejecución los detectaron: Loom no fusiona sin el CI en verde y cierra cada HU con pruebas de humo.</p></div></div>
 <div class="footer"><p>Loom · Defensa de tesis · Apartado 6.1.1</p><p class="num"></p></div>
 <aside>Este es el hallazgo más sólido del trabajo: las comprobaciones por ejecución son indispensables. Leer el código, aun con contexto, no sustituye compilarlo, probarlo y ejecutarlo en un ambiente desplegado. Términos de esta diapositiva: PI5 = Pregunta 5 (exploratoria): ¿qué defectos superan la revisión y la compilación y solo aparecen al ejecutar?. E1c = Corrida completa del proyecto P1, control de inventarios (Java con Spring Boot y Angular), 21 de septiembre de 2026. pruebas de humo = Pruebas contra la aplicación ya desplegada: Loom escribe y ejecuta un guion de navegador (Playwright) por cada caso de prueba. E3c = Corrida completa del proyecto P2, agenda de un taller mecánico (Node con NestJS y React), 26 y 27 de septiembre de 2026. CI = Integración continua: GitHub compila y corre las pruebas de cada Pull Request; Loom no fusiona si no está en verde. HU = Historia de usuario: un requerimiento escrito desde el punto de vista de quien usa el sistema, con sus criterios de aceptación.</aside>
 </section>

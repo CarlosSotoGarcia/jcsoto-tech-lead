@@ -1,19 +1,18 @@
-<section class="con-pie" id="esfuerzo-humano" data-transition="fade">
-<p class="kicker">RESPALDO · ANÁLISIS POSTERIOR A LA TESIS · ESTIMACIÓN</p>
-<h2 style="margin-bottom:24px">¿Cuánto esfuerzo humano representa el código que generó Loom?</h2>
+<section id="esfuerzo-humano" data-transition="fade">
+<p class="kicker">RESPALDO · ESTIMACIÓN POSTERIOR A LA TESIS</p>
+<h2 style="margin-bottom:24px">Esfuerzo humano equivalente al código generado</h2>
 <table style="font-size:24px">
-<tr class="head"><th style="width:16%">Corrida</th><th style="width:17%">Código de producción</th><th style="width:25%">Equipo promedio (nominal)<span class="gl">ⁱ</span></th><th style="width:25%">Equipo experto (más favorable a la persona)</th><th>Loom</th></tr>
-<tr><td><b>E1c<span class="gl">ⁱ</span></b> · Java y Angular</td><td>3,657 líneas</td><td>1,860 h<br>269 a 356 mil pesos</td><td>287 h (7 semanas)<br>42 a 55 mil pesos</td><td class="ok">1.9 h de proceso<br>≈&nbsp;290 pesos</td></tr>
-<tr><td><b>E3c<span class="gl">ⁱ</span></b> · Node y React</td><td>8,304 líneas</td><td>4,583 h<br>664 a 877 mil pesos</td><td>605 h (15 semanas)<br>88 a 116 mil pesos</td><td class="ok">4.7 h de proceso<br>≈&nbsp;2,100 pesos</td></tr>
+<tr class="head"><th style="width:16%">Corrida</th><th style="width:17%">Código de producción</th><th style="width:25%">Equipo promedio (nominal)</th><th style="width:25%">Equipo experto (más favorable a la persona)</th><th>Loom</th></tr>
+<tr><td><b>E1c</b> · Java y Angular</td><td>3,657 líneas</td><td>1,860 h<br>269 a 356 mil pesos</td><td>287 h (7 semanas)<br>42 a 55 mil pesos</td><td class="ok">1.9 h de proceso<br>≈&nbsp;290 pesos</td></tr>
+<tr><td><b>E3c</b> · Node y React</td><td>8,304 líneas</td><td>4,583 h<br>664 a 877 mil pesos</td><td>605 h (15 semanas)<br>88 a 116 mil pesos</td><td class="ok">4.7 h de proceso<br>≈&nbsp;2,100 pesos</td></tr>
 </table>
 <div class="cards c3" style="margin-top:20px">
-<div class="card" style="padding:24px 28px"><p class="tag">Método</p><p>COCOMO II.2000<span class="gl">ⁱ</span> (Boehm, USC) con el tamaño real de los repositorios generados; solo código de producción, sin pruebas ni configuración.</p></div>
-<div class="card" style="padding:24px 28px"><p class="tag">Costo de la persona</p><p>Salario bruto de un desarrollador senior en México: 22,009 a 29,100 pesos al mes (Indeed y Payscale, 2026), sin prestaciones.</p></div>
-<div class="card warn" style="padding:24px 28px"><p class="tag">Lo que no incluye</p><p>Las horas de supervisión de la persona en Loom, que no se midieron. Por eso no se afirma «N veces más rápido».</p></div>
+<div class="card" style="padding:24px 28px"><p class="tag">Método</p><p>COCOMO II.2000 (Boehm, USC) con el tamaño real de los repositorios generados; solo código de producción, sin pruebas ni configuración.</p></div>
+<div class="card" style="padding:24px 28px"><p class="tag">Costo de referencia</p><p>Salario bruto de un desarrollador senior en México: 22,009 a 29,100 pesos al mes (Indeed y Payscale, 2026), sin prestaciones.</p></div>
+<div class="card warn" style="padding:24px 28px"><p class="tag">Exclusiones</p><p>Las horas de supervisión de la persona en Loom, que no se midieron. Por ello no se reporta un factor de aceleración.</p></div>
 </div>
 <div class="grow"></div>
-<div class="verdict" style="margin-top:16px"><div class="v ok"><span class="ic">✓</span><p>Aun en el escenario más favorable a la persona, son semanas de trabajo experto contra horas de proceso más la supervisión.</p></div><div class="v warn"><span class="ic">◐</span><p>Es una estimación hecha para esta defensa, fuera de la tesis; sus supuestos están documentados.</p></div></div>
-<p class="pie"><span class="gl">ⁱ</span> <b>Nominal</b> factores de COCOMO II en su valor medio · <b>E1c</b> corrida del proyecto de inventarios (Java y Angular) · <b>E3c</b> corrida del proyecto de agenda de taller (Node y React) · <b>COCOMO II</b> modelo de estimación de esfuerzo (Boehm)</p>
+<div class="verdict" style="margin-top:16px"><div class="v ok"><span class="ic">✓</span><p>En el escenario más favorable a la persona, el código equivale a semanas de trabajo experto, frente a horas de proceso más la supervisión.</p></div><div class="v warn"><span class="ic">◐</span><p>Estimación elaborada para esta defensa, fuera de la tesis, con sus supuestos documentados.</p></div></div>
 <div class="footer"><p>Loom · Defensa de tesis · Estimación posterior (diciembre de 2026)</p><p class="num"></p></div>
 <aside>COCOMO II Post-Architecture: PM = 2.94 · KSLOC^E · ΠEM, 152 h por persona-mes. Nominal: factores de escala nominales (E = 1.0997). Equipo experto: factores de escala en Extra High (E = 0.91) y analistas y programadores en el percentil 90 con 6 años o más de experiencia y herramientas maduras (multiplicadores ACAP 0.71, PCAP 0.76, PCON 0.81, APEX 0.81, PLEX 0.85, LTEX 0.84, TOOL 0.78). Costo de Loom: costo nocional del CLI (16.67 y 120.99 USD) al FIX de 17.44. Salvedades: COCOMO tiende a dar cifras altas en aplicaciones pequeñas; el código generado por IA puede ser más extenso que el de una persona; el CLI se usó con una suscripción. Si preguntan por la calidad: el código de Loom también tuvo omisiones (2 y 9 casos fallidos). Detalle completo en itz/defensa/estimacion-esfuerzo-humano.md. Términos de esta diapositiva: (nominal) = Factores del modelo en su valor medio: un equipo y un proyecto promedio. E1c = Corrida completa del proyecto P1, control de inventarios (Java con Spring Boot y Angular), 21 de septiembre de 2026. E3c = Corrida completa del proyecto P2, agenda de un taller mecánico (Node con NestJS y React), 26 y 27 de septiembre de 2026. COCOMO II.2000 = Modelo de estimación de esfuerzo de software (Boehm, USC): persona-mes = 2.94 × (miles de líneas)^E × multiplicadores; 152 h por persona-mes.</aside>
 </section>

@@ -1,6 +1,6 @@
 <section id="pi3-generalizacion" data-transition="fade">
-<p class="kicker">CAPÍTULO 5 · RESULTADOS · PI3 · GENERALIZACIÓN</p>
-<h2>Las skills no cambiaron; la plataforma tuvo que soltar supuestos del primer proyecto</h2>
+<p class="kicker">CAPÍTULO 5 · RESULTADOS</p>
+<h2>PI3: generalización</h2>
 <table>
 <tr class="head"><th style="width:38%">Supuesto de Loom</th><th style="width:34%">Efecto en el segundo proyecto</th><th>Corrección</th></tr>
 <tr><td>Backend y frontend viven en la raíz del repositorio</td><td class="bad">El release automático falló</td><td class="ok">ADR-0086: buscar también en apps/, packages/ y services/</td></tr>
@@ -9,7 +9,7 @@
 <tr><td>La compuerta encuentra el proyecto de cada capa</td><td class="bad">La compuerta no se ejecutó</td><td class="bad">Abierto</td></tr>
 </table>
 <div class="grow"></div>
-<div class="verdict"><div class="v ok"><span class="ic">✓</span><p>Las skills funcionaron sin cambios en el segundo proyecto.</p></div><div class="v bad"><span class="ic">✗</span><p>Cuatro supuestos de la plataforma fallaron: tres se corrigieron con un ADR y uno sigue abierto.</p></div></div>
+<div class="verdict"><div class="v ok"><span class="ic">✓</span><p>Las skills se usaron sin cambios en el segundo proyecto.</p></div><div class="v bad"><span class="ic">✗</span><p>Fallaron cuatro supuestos de la plataforma: tres se corrigieron mediante un ADR y uno permanece abierto.</p></div></div>
 <div class="footer"><p>Loom · Defensa de tesis · Apartado 5.2.12</p><p class="num"></p></div>
 <aside>Respuesta parcial a PI3: el flujo completó el ciclo en otro dominio y otro stack sin cambiar ninguna skill, pero hizo falta corregir tres supuestos de la plataforma sobre la forma del proyecto, y queda uno abierto. Lección: las pruebas y la infraestructura deben adaptarse a la forma del código que se genera, no al revés.</aside>
 </section>

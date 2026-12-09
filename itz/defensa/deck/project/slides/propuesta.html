@@ -1,6 +1,6 @@
-<section class="con-pie" id="propuesta" data-transition="fade">
-<p class="kicker">CAPÍTULO 4 · METODOLOGÍA IMPLEMENTADA · LA PROPUESTA</p>
-<h2>Todas las etapas parten de la misma HU, y cada resultado se comprueba ejecutándolo</h2>
+<section id="propuesta" data-transition="fade">
+<p class="kicker">CAPÍTULO 4 · METODOLOGÍA</p>
+<h2>Flujo propuesto</h2>
 <div class="col" style="gap:28px">
 <div class="flow in" style="--i:0">
 <div class="step key"><p>Historia de usuario</p></div><x-shape kind="arrow-right" class="arrow"></x-shape>
@@ -10,21 +10,20 @@
 <div class="step"><p>Paquetes de trabajo</p></div>
 </div>
 <div class="flow in" style="--i:1">
-<div class="step"><p>Código y Pull Request<span class="gl">ⁱ</span></p></div><x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step"><p>Código y Pull Request</p></div><x-shape kind="arrow-right" class="arrow"></x-shape>
 <div class="step gate"><p>Compuertas de ejecución</p></div><x-shape kind="arrow-right" class="arrow"></x-shape>
 <div class="step key"><p>Revisión con contexto</p></div><x-shape kind="arrow-right" class="arrow"></x-shape>
-<div class="step gate"><p>CI<span class="gl">ⁱ</span> en verde y fusión</p></div><x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step gate"><p>CI en verde y fusión</p></div><x-shape kind="arrow-right" class="arrow"></x-shape>
 <div class="step"><p>Despliegue</p></div><x-shape kind="arrow-right" class="arrow"></x-shape>
 <div class="step gate"><p>Pruebas de humo</p></div>
 </div>
-<div class="band in" style="--i:2"><p><b>Contexto común:</b> la HU<span class="gl">ⁱ</span>, sus criterios de aceptación, sus casos de prueba y la arquitectura aprobada llegan al código, a la revisión y a las pruebas de humo<span class="gl">ⁱ</span>.</p></div>
+<div class="band in" style="--i:2"><p><b>Contexto común:</b> la HU, sus criterios de aceptación, sus casos de prueba y la arquitectura aprobada se entregan a la generación de código, a la revisión y a las pruebas de humo.</p></div>
 <div class="row in" style="--i:3; gap:40px">
 <div class="legend"><div class="swatch" style="background:#2f6fc4"></div><p class="small">Comprobación que no depende del modelo</p></div>
 <div class="legend"><div class="swatch" style="background:#d9661f"></div><p class="small">Punto de contexto o de decisión</p></div>
 </div>
 </div>
 <div class="grow"></div>
-<p class="pie"><span class="gl">ⁱ</span> <b>PR</b> Pull Request: cambio que se revisa antes de fusionarlo · <b>CI</b> integración continua: GitHub compila y prueba cada PR · <b>HU</b> historia de usuario · <b>Pruebas de humo</b> guion de navegador contra la aplicación desplegada</p>
 <div class="footer"><p>Loom · Defensa de tesis</p><p class="num"></p></div>
 <aside>La idea que organiza a Loom: entregar a cada etapa, como contexto explícito, la HU, sus casos de prueba y la arquitectura aprobada, y comprobar cada resultado con mecanismos que no dependen del modelo: compilación, pruebas unitarias, integración continua y ejecución contra un ambiente real. Una persona conserva las decisiones de criterio: aprobar la arquitectura y confirmar los supuestos de una historia. Términos de esta diapositiva: Pull Request = Pull Request: solicitud para integrar un cambio de código a la rama principal; ahí se revisa y se prueba antes de fusionarlo. CI = Integración continua: GitHub compila y corre las pruebas de cada Pull Request; Loom no fusiona si no está en verde. HU = Historia de usuario: un requerimiento escrito desde el punto de vista de quien usa el sistema, con sus criterios de aceptación. pruebas de humo = Pruebas contra la aplicación ya desplegada: Loom escribe y ejecuta un guion de navegador (Playwright) por cada caso de prueba.</aside>
 </section>

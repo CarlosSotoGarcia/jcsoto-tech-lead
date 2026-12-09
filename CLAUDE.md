@@ -63,7 +63,8 @@ that `itz/tesis/` reports on. Its design decisions and skill specs live in `itz/
     invent figures. Generated media (`*.mp3`, `*.wav`, `*.mp4`, `podcast/audio/`) stays out of git. edge-tts runs as a
     module (`uv run --no-project --with edge-tts python ...`) because App Control blocks its .exe.
     - `deck/` — the slide deck, published as a Claude Artifacts Slides artifact. Edit `slides_orig/`, run
-      `generar_deck.py` (adds the glossary footnotes and speaker notes into `project/`), check with `revisar_deck.py`
+      `generar_deck.py` (adds the glossary definitions to the speaker notes in `project/`; on-slide glossary footnotes are
+      off since the codirector found them cluttered — keep slide titles nominal and the wording formal, see `deck/README.md`), check with `revisar_deck.py`
       (Python from `loom/backend/.venv`, which has Playwright; it also writes PNGs to `render/`), then publish `project/`.
       See `deck/README.md`.
     - `video/` — the demo video (HyperFrames project; see its own `CLAUDE.md`). Captures must not show the GitHub user,

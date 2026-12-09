@@ -1,12 +1,14 @@
 <section id="problema" data-transition="fade">
-<p class="kicker">CAPÍTULO 1 · EL PROBLEMA</p>
-<h2>Las herramientas de IA cubren tramos sueltos del ciclo; la persona las encadena a mano</h2>
+<p class="kicker">CAPÍTULO 1 · PLANTEAMIENTO DEL PROBLEMA</p>
+<h2>Problema</h2>
+<p class="lead" style="margin-bottom:36px">Las herramientas de asistencia por IA cubren, en su mayoría, un tramo estrecho del ciclo de desarrollo [1]. Quien desarrolla una funcionalidad completa debe encadenarlas manualmente, y ese encadenamiento deja tres carencias.</p>
 <div class="cards c3">
-<div class="card bad in" style="--i:0"><p class="tag">01 · Continuidad</p><h3>Cada etapa parte de cero</h3><p>Nada garantiza que pruebas, diseño, código y revisión partan de la misma historia de usuario y de sus criterios de aceptación.</p></div>
-<div class="card bad in" style="--i:1"><p class="tag">02 · Proyecto nuevo</p><h3>Se supone que no hay código previo</h3><p>La mayor parte del trabajo ocurre sobre aplicaciones que ya existen, con convenciones y arquitectura propias.</p></div>
-<div class="card bad in" style="--i:2"><p class="tag">03 · Verificación</p><h3>Código que parece correcto</h3><p>Al endurecer las pruebas, la tasa de aciertos de los modelos evaluados se reduce hasta en 28.9 % (EvalPlus). Leer el código no sustituye ejecutarlo.</p></div>
+<div class="card bad in" style="--i:0"><p class="tag">Falta de continuidad entre etapas</p><p>No hay garantía de que los casos de prueba, el diseño, el código y la revisión partan de la misma historia de usuario y de sus criterios de aceptación.</p></div>
+<div class="card bad in" style="--i:1"><p class="tag">Supuesto de proyecto nuevo</p><p>La mayor parte del trabajo se realiza sobre aplicaciones con código, convenciones y arquitectura existentes. Una herramienta que ignora ese avance previo lo reescribe o lo contradice.</p></div>
+<div class="card bad in" style="--i:2"><p class="tag">Verificación insuficiente</p><p>El código generado tiene apariencia correcta, sin garantía de que compile o pase sus pruebas. Con pruebas más estrictas, la tasa de aciertos de los modelos evaluados se reduce hasta en 28.9 % [4].</p></div>
 </div>
 <div class="grow"></div>
+<div class="band in" style="--i:3"><p><b>EvalPlus [4]:</b> Liu <i>et al.</i> ampliaron con casos generados automáticamente las pruebas unitarias de HumanEval, un conjunto de problemas de programación. Con las pruebas ampliadas, parte de las soluciones antes aceptadas resultó incorrecta.</p></div>
 <div class="footer"><p>Loom · Defensa de tesis</p><p class="num"></p></div>
 <aside>Las herramientas actuales generan código, sugieren pruebas o comentan un cambio ya escrito, cada una por su lado. Quien desarrolla una funcionalidad completa pasa la intención de negocio de un asistente al siguiente. Eso deja tres carencias: continuidad, el supuesto de proyecto nuevo y la verificación. El dato de EvalPlus: con pruebas más estrictas, la tasa de aciertos se reduce hasta en 28.9 % (no «baja a» 28.9 %).</aside>
 </section>

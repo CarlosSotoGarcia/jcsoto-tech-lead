@@ -76,6 +76,7 @@ def tabla_tip(m):
 EXCLUIR = {'preguntas': {'PI1', 'PI2', 'PI3', 'PI4', 'PI5'}, 'metodologia': {'E1c', 'E3c'}}
 
 NOTAS = True
+PIE_DE_GLOSARIO = False
 ICONOS = True
 ICONO = '<span class="gl">ⁱ</span>'
 iconos = []
@@ -187,7 +188,9 @@ total = 0
 for f in sorted(src.glob('*.html')):
     if f.stem in CRUDAS:
         (dst / f.name).write_text(f.read_text(encoding='utf-8'), encoding='utf-8'); continue
-    ICONOS = f.stem not in SIN_ICONOS
+    # Sin ⁱ ni nota al pie (observación del codirector, 2026-12-09): las definiciones quedan
+    # en las notas del orador y en las diapositivas de glosario.
+    ICONOS = PIE_DE_GLOSARIO and f.stem not in SIN_ICONOS
     antes = len(iconos)
     nuevo = procesar(f.stem, f.read_text(encoding='utf-8'))
     mios = iconos[antes:]

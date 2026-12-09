@@ -71,6 +71,8 @@ li { margin-bottom: 14px; }
 .card .tag { font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600; color: var(--orange); }
 .card p { font-size: 26px; }
 .card h3 { font-size: 32px; }
+.cards.amplio .card p { font-size: 31px; line-height: 1.38; }
+.cards.amplio .card .tag { font-size: 29px; }
 
 .stats { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 28px; }
 .stat { border-top: 4px solid var(--orange); padding-top: 20px; display: flex; flex-direction: column; gap: 8px; }

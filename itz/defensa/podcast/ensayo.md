@@ -9,11 +9,11 @@ que no esté en la tesis. `generar_ensayo.py` convierte este archivo en audio, e
 MENSAJE: «Voy a presentar Loom, una plataforma que toma una historia de usuario de un backlog y la lleva, con inteligencia artificial, hasta código revisado, desplegado y probado.»
 RESALTA: Saluda al jurado por nombre: M.S.C. Mariana Ortiz García (directora), Dr. Jaime Iván López Veyna (codirector), M.S.C. Andrés Salas Núñez (revisor) y M.S.C. Luis Eduardo Torres Hernández (sinodal).
 RESALTA: Anuncia la duración: unos 40 minutos, con un video de demostración.
-OJO: El título grande no es el registrado; el registrado es el subtítulo. Si lo preguntan, lee el subtítulo.
+OJO: El título de la portada es el registrado ante el Tecnológico; léelo completo, sin abreviarlo.
 PASA: «La exposición sigue el orden de la tesis.»
-VOZ: Diapositiva uno, la portada. Tienes unos cuarenta y cinco segundos. Saluda al jurado por su nombre: la maestra Mariana Ortiz García, tu directora; el doctor Jaime Iván López Veyna, codirector; el maestro Andrés Salas Núñez, revisor; y el maestro Luis Eduardo Torres Hernández, sinodal. Luego di la frase que abre todo: voy a presentar Loom, una plataforma que toma una historia de usuario de un backlog y la lleva, con inteligencia artificial, hasta código revisado, desplegado y probado. Anuncia que son unos cuarenta minutos e incluyen un video. Un detalle: el título grande no es el registrado; el registrado es el subtítulo. Si te lo preguntan, lee el subtítulo. Para pasar: la exposición sigue el orden de la tesis.
+VOZ: Diapositiva uno, la portada. Tienes unos cuarenta y cinco segundos. Saluda al jurado por su nombre: la maestra Mariana Ortiz García, tu directora; el doctor Jaime Iván López Veyna, codirector; el maestro Andrés Salas Núñez, revisor; y el maestro Luis Eduardo Torres Hernández, sinodal. Luego di la frase que abre todo: voy a presentar Loom, una plataforma que toma una historia de usuario de un backlog y la lleva, con inteligencia artificial, hasta código revisado, desplegado y probado. Anuncia que son unos cuarenta minutos e incluyen un video. Lee completo el título de la tesis, que es el que aparece en la portada. Para pasar: la exposición sigue el orden de la tesis.
 
-## 2 · indice · Índice de la presentación · 0:30
+## 2 · indice · Índice · 0:30
 MENSAJE: «La exposición sigue los seis capítulos de la tesis, del planteamiento a las conclusiones.»
 RESALTA: No leas la tabla: di que el orden es el de la tesis y que el video de la demostración está al final del capítulo 4.
 RESALTA: Menciona que después del cierre hay diapositivas de respaldo: esfuerzo humano, preguntas abiertas y glosario.
@@ -21,14 +21,14 @@ OJO: Fue una observación de la directora: que la exposición tenga índice y si
 PASA: «Empiezo por el problema que motivó el trabajo.»
 VOZ: Diapositiva dos, el índice. Treinta segundos. No leas la tabla. Di una sola idea: la exposición sigue los seis capítulos de la tesis, del planteamiento a las conclusiones, y el video de la demostración está al final del capítulo cuatro. Menciona también que después del cierre hay diapositivas de respaldo, que solo abres si el jurado pregunta. Para pasar: empiezo por el problema que motivó el trabajo.
 
-## 3 · problema · El problema · 1:30
-MENSAJE: «Las herramientas de IA cubren tramos sueltos del ciclo, y la persona las encadena a mano.»
-RESALTA: Las tres tarjetas: continuidad (cada etapa parte de cero), proyecto nuevo (se supone que no hay código previo) y verificación.
-RESALTA: EvalPlus: con pruebas más estrictas, la tasa de aciertos se reduce hasta en 28.9 %.
-RESALTA: Remate: leer el código no sustituye ejecutarlo. La idea vuelve en la diapositiva 25.
-OJO: Nunca digas «baja a 28.9 %»; di «se reduce hasta en 28.9 %».
-PASA: «De ahí sale la pregunta de investigación.»
-VOZ: Diapositiva tres, el problema. Aquí empieza el capítulo uno, el planteamiento del problema. Un minuto y medio. Tu mensaje: las herramientas de IA cubren tramos sueltos del ciclo, y la persona las encadena a mano. Recorre las tres tarjetas en orden. Continuidad: cada etapa parte de cero. Proyecto nuevo: se supone que no hay código previo, cuando casi todo el trabajo ocurre sobre aplicaciones que ya existen. Y verificación. En esa tercera tarjeta está la cifra que más cuidado pide: con pruebas más estrictas, la tasa de aciertos se reduce hasta en veintiocho punto nueve por ciento. Se reduce hasta en; nunca digas que baja a. Remata con: leer el código no sustituye ejecutarlo. Esa idea regresa en la diapositiva veinticinco, así que dila con calma. Para pasar: de ahí sale la pregunta de investigación.
+## 3 · problema · Problema · 1:30
+MENSAJE: «Las herramientas de IA cubren un tramo estrecho del ciclo, y quien desarrolla una funcionalidad completa debe encadenarlas manualmente.»
+RESALTA: Las tres carencias, una por tarjeta: falta de continuidad entre etapas, supuesto de proyecto nuevo y verificación insuficiente.
+RESALTA: EvalPlus [4]: con pruebas más estrictas, la tasa de aciertos se reduce hasta en 28.9 %.
+RESALTA: Cierre: la lectura del código no sustituye su ejecución. La idea vuelve en la diapositiva 25.
+OJO: Nunca digas «baja a 28.9 %»; di «se reduce hasta en 28.9 %». Usa lenguaje formal: «encadenarlas manualmente», no «a mano».
+PASA: «De este problema se deriva la pregunta general de investigación.»
+VOZ: Diapositiva tres, el problema. Aquí empieza el capítulo uno, el planteamiento del problema. Un minuto y medio. Tu mensaje está en el párrafo de arriba: las herramientas de IA cubren un tramo estrecho del ciclo, y quien desarrolla una funcionalidad completa debe encadenarlas manualmente. Después recorre las tres carencias, una por tarjeta. Falta de continuidad entre etapas: no hay garantía de que todo parta de la misma historia de usuario. Supuesto de proyecto nuevo: la mayor parte del trabajo se hace sobre aplicaciones que ya existen. Y verificación insuficiente. En esa tercera tarjeta está la cifra que más cuidado pide: con pruebas más estrictas, la tasa de aciertos se reduce hasta en veintiocho punto nueve por ciento. Se reduce hasta en; nunca digas que baja a. La banda de abajo explica qué hizo EvalPlus. Cierra con: la lectura del código no sustituye su ejecución. Esa idea regresa en la diapositiva veinticinco. Para pasar: de este problema se deriva la pregunta general de investigación.
 
 ## 4 · pregunta · Pregunta de investigación · 1:00
 MENSAJE: Lee la pregunta completa, despacio.
@@ -48,22 +48,21 @@ PASA: «Las preguntas sirven a un objetivo.»
 VOZ: Diapositiva cinco, las preguntas específicas. Un minuto, y es recortable si vas tarde. No leas las cinco. Nómbralas por tema: PI uno, cobertura de los criterios; PI dos, revisión con contexto; PI tres, generalización; PI cuatro, proveedores; y PI cinco, la exploratoria, los defectos que solo aparecen al ejecutar. Di que cada una se responde más adelante con datos de las corridas. Y aquí adelanta tú mismo lo incómodo: PI cuatro queda sin respuesta, porque las corridas por API no se pudieron hacer por saldo y facturación. Es mejor que lo digas tú a que lo descubra el jurado. Para pasar: las preguntas sirven a un objetivo.
 
 ## 6 · objetivo · Objetivo general · 1:00
-MENSAJE: «Diseñar e implementar un sistema de skills que, desde una historia de usuario, orqueste todo el ciclo de una funcionalidad.»
-RESALTA: Para quién: equipos pequeños y personas que desarrollan solas, con backlog en una herramienta de seguimiento.
-RESALTA: Trazabilidad: cada HU deja especificación, casos, paquetes, PR revisado e informe de pruebas de humo.
-RESALTA: Control: las compuertas impiden avanzar sobre código que no compila o no pasa sus pruebas.
-OJO: Menciona que hay once objetivos específicos y que su cumplimiento se ve en la diapositiva 28.
-PASA: «¿Por qué vale la pena hacerlo?»
-VOZ: Diapositiva seis, el objetivo general. Un minuto. Tu mensaje: diseñar e implementar un sistema de skills que, desde una historia de usuario, orqueste todo el ciclo de una funcionalidad. Después, para quién: equipos pequeños y personas que desarrollan solas, con su backlog en una herramienta de seguimiento. Y qué aporta, en dos palabras. Trazabilidad, porque cada historia deja su especificación, sus casos, sus paquetes, el Pull Request revisado y el informe de humo. Y control, porque las compuertas impiden avanzar sobre código que no compila o no pasa sus pruebas. Menciona que hay once objetivos específicos y que su cumplimiento lo muestras al final, en la diapositiva veintiocho. Para pasar: ¿por qué vale la pena hacerlo?
+MENSAJE: Lee el objetivo general completo; es el texto de la tesis.
+RESALTA: La lista entre paréntesis es el ciclo completo: casos de prueba, diagnóstico, arquitectura, paquetes, código, revisión, integración y pruebas de humo.
+RESALTA: Menciona que hay once objetivos específicos y que su cumplimiento se presenta en la diapositiva 28.
+OJO: La diapositiva ya no tiene «Para quién» ni «Qué aporta»: esos puntos se dicen en la justificación.
+PASA: «El trabajo se justifica por el contexto en que se aplica.»
+VOZ: Diapositiva seis, el objetivo general. Un minuto. La diapositiva muestra el objetivo tal como está en la tesis: léelo completo y con calma. Diseñar e implementar un sistema de skills de IA que, a partir de una historia de usuario, orqueste todo el ciclo de desarrollo de una funcionalidad. La lista entre paréntesis es el ciclo completo; no hace falta que la expliques, solo que se escuche entera. Después menciona que el objetivo se desglosa en once objetivos específicos, y que su cumplimiento lo presentas en las conclusiones, en la diapositiva veintiocho. Para pasar: el trabajo se justifica por el contexto en que se aplica.
 
 ## 7 · justificacion · Justificación · 1:15
-MENSAJE: «Una sola persona hace todo el ciclo, y cada traspaso entre herramientas tiene un costo.»
-RESALTA: Para quién: equipos pequeños y personas que desarrollan solas; una misma persona aclara, prueba, programa, revisa y despliega.
-RESALTA: El costo de no automatizar: esperas, conocimiento perdido y comunicación ineficaz en cada traspaso [5]; una revisión sin contexto no comprueba si el cambio cumple lo pedido [2].
-RESALTA: Utilidad práctica: trazabilidad (cadena de evidencia por HU) y control (compuertas de ejecución). Aporte académico: medir la revisión con contexto frente a solo el diff.
-OJO: El 55.8 % de Peng et al. [6] es de una tarea acotada, no de un ciclo completo. Dilo así.
-PASA: «Y hasta dónde llega el trabajo.»
-VOZ: Diapositiva siete, la justificación. Un minuto y cuarto. Tu mensaje: una sola persona hace todo el ciclo, y cada traspaso entre herramientas tiene un costo. Recorre las cuatro tarjetas. Para quién: equipos pequeños y personas que desarrollan solas, donde una misma persona aclara, prueba, programa, revisa y despliega. El costo de no automatizar: esperas, conocimiento perdido y comunicación ineficaz en cada traspaso, y una revisión sin contexto que no comprueba si el cambio cumple lo pedido. La utilidad práctica: trazabilidad y control. Y el aporte académico: medir si la historia, sus casos y la arquitectura mejoran la revisión frente a solo el diff. Cuida la banda de abajo: el cincuenta y cinco punto ocho por ciento más rápido es de una sola tarea acotada, no de un ciclo completo; dilo así. Para pasar: y hasta dónde llega el trabajo.
+MENSAJE: «Una misma persona recorre todo el ciclo, y cada traspaso entre etapas tiene un costo.»
+RESALTA: Contexto de aplicación: equipos pequeños y personas que desarrollan solas; esperas y pérdida de conocimiento en cada traspaso (Sedano et al. [5]).
+RESALTA: Dilo tú, porque ya no está en la diapositiva: Bacchelli y Bird [2] encontraron que el principal reto de la revisión es comprender el código y el cambio.
+RESALTA: Utilidad práctica: trazabilidad de cada HU y compuertas de ejecución. Aporte académico: medir la revisión con contexto frente a solo el diff.
+OJO: El 55.8 % de Peng et al. [6] ya no está en la diapositiva. Si lo mencionas, aclara que es de una tarea acotada.
+PASA: «Ahora, los alcances y las limitaciones del trabajo.»
+VOZ: Diapositiva siete, la justificación. Un minuto y cuarto. La diapositiva tiene tres tarjetas y quedó más ligera; lo que se quitó lo dices tú. Primera tarjeta, el contexto de aplicación: equipos pequeños y personas que desarrollan solas, donde una misma persona aclara requerimientos, prueba, programa, revisa y despliega. Cita a Sedano y colaboradores: cada traspaso implica esperas y pérdida de conocimiento. Agrega, de viva voz, a Bacchelli y Bird: el principal reto de la revisión es comprender el código y el cambio, así que una revisión sin contexto no puede comprobar lo pedido. Segunda tarjeta, la utilidad práctica: trazabilidad y control. Tercera, el aporte académico: un marco reproducible para medir si la historia, sus casos y la arquitectura mejoran la revisión. Si mencionas el cincuenta y cinco punto ocho por ciento de Peng, aclara que es de una sola tarea acotada. Para pasar: ahora, los alcances y las limitaciones.
 
 ## 8 · alcances · Alcances y limitaciones · 1:00
 MENSAJE: «Qué cubre Loom, qué queda fuera y qué limita los resultados.»
@@ -96,10 +95,10 @@ MENSAJE: «Es ciencia del diseño: se construye un artefacto y se evalúa su uti
 RESALTA: Hevner et al. (apartado 4.1.1). La guía del ITZ marca hipótesis y variables como «si es pertinente».
 RESALTA: Las tres hipótesis de una versión anterior repetían tres preguntas y no podían comprobarse.
 RESALTA: Cada pregunta se responde con las dos corridas (E1c y E3c) y con un experimento de control con Wilcoxon (0.05).
-RESALTA: Lo que entrega la tesis: el artefacto funcionando y la evidencia de qué tan bien resuelve el problema y dónde no.
+RESALTA: La banda de abajo define la ciencia del diseño [59]: se construye un artefacto y se evalúa su utilidad frente al problema que lo motiva.
 OJO: Si preguntan: las hipótesis se quitaron en la v05 a sugerencia de la directora (ADR-0093).
 PASA: «Con ese enfoque, qué se corrió y sobre qué.»
-VOZ: Diapositiva once, el enfoque. Aquí empieza el capítulo cuatro, la metodología. Un minuto. Tu mensaje: es ciencia del diseño; se construye un artefacto y se evalúa su utilidad con preguntas, no con hipótesis. Dilo al abrir la metodología, para que nadie espere la comprobación de una hipótesis. Menciona a Hevner y colaboradores. Luego explica por qué no hay hipótesis: las tres de una versión anterior repetían tres de las preguntas y no podían comprobarse, y la guía del Tecnológico marca hipótesis y variables como si es pertinente. Después, cómo se responde cada pregunta: con las dos corridas completas y con un experimento de control con la prueba de Wilcoxon. Cierra con lo que entrega la tesis: el artefacto funcionando y la evidencia de qué tan bien resuelve el problema, y dónde todavía no. Para pasar: con ese enfoque, qué se corrió y sobre qué.
+VOZ: Diapositiva once, el enfoque. Aquí empieza el capítulo cuatro, la metodología. Un minuto. Tu mensaje: es ciencia del diseño; se construye un artefacto y se evalúa su utilidad con preguntas, no con hipótesis. Dilo al abrir la metodología, para que nadie espere la comprobación de una hipótesis. Menciona a Hevner y colaboradores. Luego explica por qué no hay hipótesis: las tres de una versión anterior repetían tres de las preguntas y no podían comprobarse, y la guía del Tecnológico marca hipótesis y variables como si es pertinente. Después, cómo se responde cada pregunta: con las dos corridas completas y con un experimento de control con la prueba de Wilcoxon. Cierra con la banda de abajo: en la ciencia del diseño se construye un artefacto y se evalúa su utilidad frente al problema que lo motiva. Para pasar: con ese enfoque, qué se corrió y sobre qué.
 
 ## 12 · metodologia · Diseño de la investigación · 1:00
 MENSAJE: «Dos corridas completas en proyectos distintos y un experimento de control sobre la revisión.»
@@ -181,14 +180,14 @@ OJO: Di antes de que pregunten: la comparación muestra la forma de cada corrida
 PASA: «Ahora, pregunta por pregunta. PI1: cobertura.»
 VOZ: Diapositiva veinte, la comparación. Un minuto, recortable. Tu mensaje: las dos completaron el ciclo, y ninguna desplegó al primer intento. Señala las barras: aprobados, ochenta y dos y sesenta y siete por ciento; bloqueados, catorce y veinticuatro por ciento. Y di antes de que te pregunten que esta comparación muestra la forma de cada corrida, no compara calidad, porque entre una y otra cambiaron el modelo y la versión de la plataforma. Cierra con los tres rasgos que se repiten: lo que la revisión no ve aparece al ejecutar; el despliegue es la etapa más frágil; y los bloqueados vienen de datos o cuentas que el ambiente no tenía. Para pasar: ahora, pregunta por pregunta. PI uno, cobertura.
 
-## 21 · pi1-cobertura · PI1: cobertura · 1:15
-MENSAJE: «Todos los criterios quedaron cubiertos, pero siete de cada diez los infirió el sistema.»
+## 21 · pi1-cobertura · PI1: cobertura de los criterios de aceptación · 1:15
+MENSAJE: «Todos los criterios tienen al menos un caso de prueba, pero el 70 % fue inferido por el sistema.»
 RESALTA: 110 de 110 criterios con al menos un caso; 77 inferidos (70 %).
-RESALTA: Lo que sí dice: ningún caso apunta a un criterio que no exista.
-RESALTA: Lo que no dice: cubrir no es verificar. De 145 casos, 104 aprobados, 11 fallidos y 30 bloqueados.
-OJO: Nunca digas «cobertura del 100 %» a secas. Si preguntan «¿se evalúa contra sí mismo?»: es un riesgo real y declarado; Loom marca los supuestos y no avanza hasta que una persona los confirma.
-PASA: «PI2 es la que tiene experimento de control.»
-VOZ: Diapositiva veintiuno, PI uno, cobertura. Un minuto y cuarto. Tu mensaje: todos los criterios quedaron cubiertos, pero siete de cada diez los infirió el sistema. Las cifras: ciento diez de ciento diez criterios con al menos un caso, y setenta y siete de ellos inferidos, el setenta por ciento. Lo que sí dice: ningún caso apunta a un criterio que no exista. Lo que no dice: cubrir no es verificar; de ciento cuarenta y cinco casos, ciento cuatro se aprobaron, once fallaron y treinta quedaron bloqueados. Cuidado con decir cobertura del cien por ciento a secas: di siempre la otra mitad, que siete de cada diez fueron inferidos. Y si te preguntan si Loom se evalúa contra sí mismo: es un riesgo real y declarado; Loom marca los supuestos y no avanza hasta que una persona los confirma. Para pasar: PI dos es la que tiene experimento de control.
+RESALTA: Trazabilidad: ningún caso hace referencia a un criterio inexistente.
+RESALTA: Límite de la medición: la cobertura no equivale a verificación. De 145 casos, 104 aprobados, 11 fallidos y 30 bloqueados.
+OJO: Nunca digas «cobertura del 100 %» a secas. Si preguntan «¿se evalúa contra sí mismo?»: es un riesgo declarado; Loom marca los supuestos y no avanza hasta que una persona los confirma.
+PASA: «PI2 se respondió con un experimento de control.»
+VOZ: Diapositiva veintiuno, PI uno, cobertura de los criterios de aceptación. Un minuto y cuarto. Tu mensaje: todos los criterios tienen al menos un caso de prueba, pero el setenta por ciento fue inferido por el sistema. Las cifras: ciento diez de ciento diez criterios con al menos un caso, y setenta y siete de ellos inferidos. La tarjeta de trazabilidad: ningún caso hace referencia a un criterio inexistente. La tarjeta del límite de la medición: la cobertura no equivale a verificación; de ciento cuarenta y cinco casos, ciento cuatro se aprobaron, once fallaron y treinta quedaron bloqueados. Nunca digas cobertura del cien por ciento a secas: di siempre que siete de cada diez criterios fueron inferidos. Y si te preguntan si Loom se evalúa contra sí mismo: es un riesgo declarado; Loom marca los supuestos y no avanza hasta que una persona los confirma. Para pasar: PI dos se respondió con un experimento de control.
 
 ## 22 · expc-diseno · PI2: diseño del experimento · 1:00, recortable
 MENSAJE: «¿Revisa mejor el modelo cuando conoce la historia de usuario?»
@@ -227,14 +226,14 @@ PASA: «Última pregunta: ¿generaliza?»
 VOZ: Diapositiva veinticinco, lo que solo aparece al ejecutar. Un minuto y medio, y esta no se recorta nunca. Tu mensaje: es el hallazgo más sólido del trabajo; las comprobaciones por ejecución son indispensables. Recorre las tres tarjetas. En E uno ce, la bitácora de auditoría no apareció en ninguna de las sesenta y seis observaciones de sus doce revisiones; la encontraron las pruebas de humo. En E tres ce, las pruebas de humo encontraron nueve omisiones, otra vez la auditoría entre ellas. Y la integración continua detuvo dos paquetes; uno ya lo había aprobado la revisión. Cierra conectando con la diapositiva tres: leer el código, aun con contexto, no sustituye ejecutarlo. Dilo con convicción: es la idea que quieres que el jurado se lleve. Para pasar: última pregunta, ¿generaliza?
 
 ## 26 · pi3-generalizacion · PI3: generalización · 1:15
-MENSAJE: «Las skills no cambiaron; la plataforma tuvo que soltar supuestos del primer proyecto.»
+MENSAJE: «Las skills se usaron sin cambios; la plataforma tuvo que corregir supuestos heredados del primer proyecto.»
 RESALTA: Estructura en la raíz del repositorio → falló el release → ADR-0086.
-RESALTA: Base de datos en variables sueltas y en JDBC → el backend no arrancó → ADR-0087.
+RESALTA: Base de datos en variables separadas y en JDBC → el backend no arrancó → ADR-0087.
 RESALTA: Rol igual al nombre de una cuenta → 33 de 35 casos bloqueados en una HU → ADR-0088.
-RESALTA: La compuerta que encuentra el proyecto de cada capa → sigue abierto.
-OJO: Es respuesta parcial: el flujo generaliza, la infraestructura todavía no del todo. Lección: adaptar pruebas e infraestructura a la forma del código generado, no al revés.
-PASA: «Junto todo en una tabla de respuestas.»
-VOZ: Diapositiva veintiséis, PI tres, generalización. Un minuto y cuarto. Tu mensaje: las skills no cambiaron; la plataforma tuvo que soltar supuestos del primer proyecto. Recorre la tabla fila por fila, rápido. Suponer el backend y el frontend en la raíz del repositorio hizo fallar el release, y se corrigió con el ADR ochenta y seis. La base de datos en variables sueltas impidió arrancar el backend: ADR ochenta y siete. El rol del caso igual al nombre de una cuenta bloqueó treinta y tres de treinta y cinco casos de una historia: ADR ochenta y ocho. Y la compuerta que busca cada capa sigue abierta. Por eso es una respuesta parcial: el flujo generaliza, la infraestructura todavía no del todo. La lección: las pruebas y la infraestructura deben adaptarse a la forma del código generado, no al revés. Para pasar: junto todo en una tabla de respuestas.
+RESALTA: La compuerta que localiza el proyecto de cada capa → sigue abierto.
+OJO: Es una respuesta parcial. Conclusión: las pruebas y la infraestructura deben adaptarse a la estructura del código generado.
+PASA: «Las respuestas a las cinco preguntas se resumen en la siguiente tabla.»
+VOZ: Diapositiva veintiséis, PI tres, generalización. Un minuto y cuarto. Tu mensaje: las skills se usaron sin cambios, pero la plataforma tuvo que corregir supuestos heredados del primer proyecto. Recorre la tabla fila por fila. Suponer el backend y el frontend en la raíz del repositorio hizo fallar el release, y se corrigió con el ADR ochenta y seis. La base de datos en variables separadas impidió arrancar el backend: ADR ochenta y siete. El rol del caso igual al nombre de una cuenta bloqueó treinta y tres de treinta y cinco casos de una historia: ADR ochenta y ocho. Y la compuerta que localiza cada capa sigue abierta. Por eso es una respuesta parcial. La conclusión: las pruebas y la infraestructura deben adaptarse a la estructura del código que se genera. Para pasar: las respuestas a las cinco preguntas se resumen en la siguiente tabla.
 
 ## 27 · respuestas · Respuestas a las preguntas · 1:45, no recortar
 MENSAJE: «El sistema se implementó y completó el ciclo de punta a punta en dos proyectos; las comprobaciones por ejecución son indispensables.»
@@ -309,17 +308,17 @@ VOZ: Diapositiva treinta y cuatro, la estimación de esfuerzo. Es de respaldo, d
 MENSAJE: «Son las preguntas que yo mismo me hago, y cómo las respondo hoy.»
 RESALTA: Preséntala como honestidad intelectual.
 RESALTA: Ámbar: límites que se cierran con más medición. Verde: preguntas con una respuesta favorable ya disponible.
-RESALTA: Elige una o dos; por ejemplo, la de una IA calificando a otra IA, el límite principal de PI2.
+RESALTA: Elige una o dos; por ejemplo, la calificación de un modelo por otro, la principal limitación de PI2.
 OJO: Es de respaldo: ábrela cuando empiecen las preguntas; te sirve de apoyo.
 PASA: Vuelve al cierre o a la pregunta del jurado.
-VOZ: Diapositiva treinta y cinco, preguntas abiertas. Es de respaldo, después del cierre. Tu mensaje: son las preguntas que yo mismo me hago, y cómo las respondo hoy. Preséntala como honestidad intelectual. Explica los colores: las ámbar son límites que se cierran con más medición; las verdes ya tienen una respuesta favorable. No las leas todas: elige una o dos, por ejemplo la de una IA calificando a otra, que es el límite principal de PI dos. Ábrela cuando empiecen las preguntas: te sirve de apoyo.
+VOZ: Diapositiva treinta y cinco, preguntas abiertas. Es de respaldo, después del cierre. Tu mensaje: estas son las preguntas abiertas del trabajo y su estado actual. Explica los colores: las ámbar son límites que se cierran con más medición; las verdes ya tienen una respuesta favorable. No las leas todas: elige una o dos, por ejemplo la calificación de un modelo por otro, que es la principal limitación de PI dos. Ábrela cuando empiecen las preguntas: te sirve de apoyo.
 
 ## 36 · glosario-1 · Glosario 1: preguntas, corridas y revisión · respaldo
-MENSAJE: No se presenta: se abre solo si el jurado pregunta por un término marcado con ⁱ.
+MENSAJE: No se presenta: se abre solo si el jurado pregunta por un término.
 RESALTA: Aquí están PI1 a PI5, E1c y E3c, HU, Pull Request, diff, CI, pruebas de humo y el segundo modelo.
 OJO: Lee la definición corta de la pantalla y vuelve a tu respuesta.
 PASA: Regresa a la diapositiva donde estabas.
-VOZ: Diapositivas treinta y seis y treinta y siete, el glosario. No se presentan; son de respaldo, después del cierre. Solo las abres si el jurado pregunta por un término marcado con la i pequeña naranja. Memoriza dónde está cada cosa. La treinta y seis tiene las preguntas, las corridas y la revisión: PI uno a PI cinco, las dos corridas, historia de usuario, Pull Request, diff, integración continua, pruebas de humo y el segundo modelo.
+VOZ: Diapositivas treinta y seis y treinta y siete, el glosario. No se presentan; son de respaldo, después del cierre. Solo las abres si el jurado pregunta por un término; las diapositivas ya no llevan notas al pie. Memoriza dónde está cada cosa. La treinta y seis tiene las preguntas, las corridas y la revisión: PI uno a PI cinco, las dos corridas, historia de usuario, Pull Request, diff, integración continua, pruebas de humo y el segundo modelo.
 
 ## 37 · glosario-2 · Glosario 2: conceptos, herramientas y métodos · respaldo
 MENSAJE: Conceptos, herramientas y métodos, también de respaldo.
