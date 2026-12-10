@@ -1,5 +1,5 @@
 # Render como el visor de Slides (reference/viewer.md) + detección de textos encimados o desbordados.
-import json, sys, pathlib
+import base64, json, re, sys, pathlib
 from playwright.sync_api import sync_playwright
 base = pathlib.Path(__file__).parent / 'project'
 deck = json.loads((base/'deck.json').read_text(encoding='utf-8'))
@@ -16,6 +16,21 @@ th, td { padding: .35em .6em; text-align: left; border: solid #0003; border-widt
 x-shape, x-icon, x-embed { display: block } x-embed { background: #8884 !important }"""
 css = (base/'deck.css').read_text(encoding='utf-8')
 quiero = sys.argv[1:] or orden
+# Las imágenes del deck son assets del artifact (/_blob/<id>) que no cargan fuera del visor. Para el render
+# (que usan el PowerPoint, el ensayo y el discurso) se sustituyen por su archivo local (mismo sha256).
+RAIZ = pathlib.Path(__file__).resolve().parents[3]
+BLOBS = {
+    '79cc926f14a19aae0ea782ed64b37ae0': 'itz/tesis/evidencia/corrida-E1c-2026-09-21/capturas/14-lista-de-hus-con-paquetes.png',
+    '19848c10c955befe2f20d0ac9fefdb4d': 'itz/tesis/evidencia/corrida-E1c-2026-09-21/capturas/19-BASE-PT-01-observaciones-de-la-revision.png',
+    '7916dd4926340efd73177e57045141df': 'itz/defensa/video/demo-loom-e1c-still.png',
+}
+def blobs_locales(html):
+    def uri(m):
+        f = RAIZ / BLOBS.get(m.group(1), '')
+        if not f.is_file():
+            print('sin archivo local para el blob', m.group(1)); return m.group(0)
+        return 'src="data:image/png;base64,' + base64.b64encode(f.read_bytes()).decode() + '"'
+    return re.sub(r'src="/_blob/([0-9a-f]+)"', uri, html)
 FIX = """() => { const s=document.querySelector('section');
  for (const el of s.querySelectorAll('*')) { const p=el.parentElement; if(!p) continue; const cs=getComputedStyle(p), c=getComputedStyle(el);
    if (cs.display.includes('flex') && cs.flexDirection.startsWith('column') && parseFloat(c.flexGrow)>0) el.style.minHeight='0'; }
@@ -33,7 +48,7 @@ with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width':1920,'height':1080})
     for sid in quiero:
         i = orden.index(sid)
-        html = (base/'slides'/f'{sid}.html').read_text(encoding='utf-8')
+        html = blobs_locales((base/'slides'/f'{sid}.html').read_text(encoding='utf-8'))
         doc = f'<!doctype html><html><head><meta charset="utf-8">{fonts}<style>{VCSS}</style><style>{css} body{{counter-reset:page {i}}} .in{{animation:none!important}}</style></head><body>{html}</body></html>'
         pg.set_content(doc, wait_until='networkidle')
         r = pg.evaluate(FIX)

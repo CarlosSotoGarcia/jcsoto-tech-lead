@@ -21,3 +21,6 @@ itz/defensa/**/*.mp4
 itz/defensa/video/.hyperframes/
 itz/defensa/video/snapshots/
 itz/defensa/deck/render/
+
+# Versión para proyectar (PowerPoint y PDF con el video incrustado)
+itz/defensa/deck/salida/
