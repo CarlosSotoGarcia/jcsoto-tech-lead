@@ -7,19 +7,19 @@ que no esté en la tesis. `generar_ensayo.py` convierte este archivo en audio, e
 
 ## 1 · portada · Portada · 0:45
 MENSAJE: «Voy a presentar Loom, una plataforma que toma una historia de usuario de un backlog y la lleva, con inteligencia artificial, hasta código revisado, desplegado y probado.»
-RESALTA: Saluda al jurado por nombre: M.S.C. Mariana Ortiz García (directora), Dr. Jaime Iván López Veyna (codirector), M.S.C. Andrés Salas Núñez (revisor) y M.S.C. Luis Eduardo Torres Hernández (sinodal).
+RESALTA: Saluda al jurado por nombre: M.S.C. Mariana Ortiz García (directora), Dr. Jaime Iván López Veyna (codirector) y M.S.C. Andrés Salas Núñez (revisor). Son los tres sinodales del examen.
 RESALTA: Anuncia la duración: unos 40 minutos, con un video de demostración.
 OJO: El título de la portada es el registrado ante el Tecnológico; léelo completo, sin abreviarlo.
 PASA: «La exposición sigue el orden de la tesis.»
-VOZ: Diapositiva uno, la portada. Tienes unos cuarenta y cinco segundos. Saluda al jurado por su nombre: la maestra Mariana Ortiz García, tu directora; el doctor Jaime Iván López Veyna, codirector; el maestro Andrés Salas Núñez, revisor; y el maestro Luis Eduardo Torres Hernández, sinodal. Luego di la frase que abre todo: voy a presentar Loom, una plataforma que toma una historia de usuario de un backlog y la lleva, con inteligencia artificial, hasta código revisado, desplegado y probado. Anuncia que son unos cuarenta minutos e incluyen un video. Lee completo el título de la tesis, que es el que aparece en la portada. Para pasar: la exposición sigue el orden de la tesis.
+VOZ: Diapositiva uno, la portada. Tienes unos cuarenta y cinco segundos. Saluda al jurado por su nombre: la maestra Mariana Ortiz García, tu directora; el doctor Jaime Iván López Veyna, codirector, y el maestro Andrés Salas Núñez, revisor. Son los tres sinodales del examen. Luego di la frase que abre todo: voy a presentar Loom, una plataforma que toma una historia de usuario de un backlog y la lleva, con inteligencia artificial, hasta código revisado, desplegado y probado. Anuncia que son unos cuarenta minutos e incluyen un video. Lee completo el título de la tesis, que es el que aparece en la portada. Para pasar: la exposición sigue el orden de la tesis.
 
 ## 2 · indice · Índice · 0:30
 MENSAJE: «La exposición sigue los seis capítulos de la tesis, del planteamiento a las conclusiones.»
-RESALTA: No leas la tabla: di que el orden es el de la tesis y que el video de la demostración está al final del capítulo 4.
+RESALTA: No leas la lista: di que el orden es el de la tesis, que cada sección lleva su número de diapositiva y que el video de la demostración es la diapositiva 16.
 RESALTA: Menciona que después del cierre hay diapositivas de respaldo: esfuerzo humano, preguntas abiertas y glosario.
-OJO: Fue una observación de la directora: que la exposición tenga índice y siga cada capítulo. Que se note.
+OJO: Fueron observaciones de la directora: que la exposición siga cada capítulo y que el índice sea de la presentación, con el número de cada diapositiva. Que se note.
 PASA: «Empiezo por el problema que motivó el trabajo.»
-VOZ: Diapositiva dos, el índice. Treinta segundos. No leas la tabla. Di una sola idea: la exposición sigue los seis capítulos de la tesis, del planteamiento a las conclusiones, y el video de la demostración está al final del capítulo cuatro. Menciona también que después del cierre hay diapositivas de respaldo, que solo abres si el jurado pregunta. Para pasar: empiezo por el problema que motivó el trabajo.
+VOZ: Diapositiva dos, el índice. Treinta segundos. No leas la lista. Di una sola idea: la exposición sigue los seis capítulos de la tesis, del planteamiento a las conclusiones; cada sección lleva su número de diapositiva, y el video de la demostración es la diapositiva dieciséis. Menciona también que después del cierre hay diapositivas de respaldo, que solo abres si el jurado pregunta. Para pasar: empiezo por el problema que motivó el trabajo.
 
 ## 3 · problema · Problema · 1:30
 MENSAJE: «Las herramientas de IA cubren un tramo estrecho del ciclo, y quien desarrolla una funcionalidad completa debe encadenarlas manualmente.»
@@ -289,11 +289,11 @@ VOZ: La treinta y dos tiene las del marco teórico y la metodología: la ciencia
 
 ## 33 · cierre · Cierre · 0:30
 MENSAJE: «Una historia de usuario como contexto común, y cada resultado comprobado ejecutándolo.»
-RESALTA: Agradece al comité y al jurado por nombre: M.S.C. Mariana Ortiz García, Dr. Jaime Iván López Veyna, M.S.C. Andrés Salas Núñez y M.S.C. Luis Eduardo Torres Hernández.
+RESALTA: Agradece a los tres sinodales por nombre: M.S.C. Mariana Ortiz García, Dr. Jaime Iván López Veyna y M.S.C. Andrés Salas Núñez.
 RESALTA: Si sobra tiempo, ofrece la demo en vivo antes de las preguntas.
 OJO: Luego, silencio: deja que el jurado empiece.
 PASA: Preguntas del jurado.
-VOZ: Diapositiva treinta y tres, el cierre. Treinta segundos. Di la frase que resume todo: una historia de usuario como contexto común, y cada resultado comprobado ejecutándolo. Agradece al comité y al jurado por su nombre: la maestra Mariana Ortiz García, el doctor Jaime Iván López Veyna, el maestro Andrés Salas Núñez y el maestro Luis Eduardo Torres Hernández. Si sobra tiempo, ofrece la demo en vivo antes de las preguntas. Y luego, silencio: deja que el jurado empiece. No llenes ese silencio; es normal que tarden unos segundos.
+VOZ: Diapositiva treinta y tres, el cierre. Treinta segundos. Di la frase que resume todo: una historia de usuario como contexto común, y cada resultado comprobado ejecutándolo. Agradece a los tres sinodales por su nombre: la maestra Mariana Ortiz García, el doctor Jaime Iván López Veyna y el maestro Andrés Salas Núñez. Si sobra tiempo, ofrece la demo en vivo antes de las preguntas. Y luego, silencio: deja que el jurado empiece. No llenes ese silencio; es normal que tarden unos segundos.
 
 ## 34 · esfuerzo-humano · Estimación de esfuerzo humano · respaldo
 MENSAJE: «Aun en el escenario más favorable a la persona, son semanas de trabajo experto contra horas de proceso más la supervisión.»

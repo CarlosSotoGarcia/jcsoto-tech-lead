@@ -9,7 +9,7 @@ Registro formal de estudiante (revisión del 2026-12-09, a partir de las observa
 sin frases de efecto y sin construcciones del tipo «no es X, es Y».
 
 ## 1 · portada · Portada · 0:45
-Buenos días. Maestra Mariana Ortiz García, directora de esta tesis; doctor Jaime Iván López Veyna, codirector; maestro Andrés Salas Núñez, revisor; maestro Luis Eduardo Torres Hernández, sinodal. Agradezco su presencia.
+Buenos días. Maestra Mariana Ortiz García, directora de esta tesis; doctor Jaime Iván López Veyna, codirector, y maestro Andrés Salas Núñez, revisor. Agradezco su presencia.
 
 Mi nombre es Juan Carlos Soto García. Presento la tesis de la Maestría en Sistemas Computacionales titulada «Sistema de skills de IA que orquesta el ciclo de desarrollo de una funcionalidad a partir de historias de usuario: de la especificación al Pull Request revisado».
 
@@ -257,7 +257,7 @@ Esta segunda lámina contiene las del marco teórico y la metodología: Hevner p
 ## 33 · cierre · Cierre · 0:30
 Con esto concluyo la exposición.
 
-Agradezco a mi directora, la maestra Mariana Ortiz García; a mi codirector, el doctor Jaime Iván López Veyna; al maestro Andrés Salas Núñez y al maestro Luis Eduardo Torres Hernández. Gracias por su atención. Quedo atento a sus preguntas y comentarios.
+Agradezco a mi directora, la maestra Mariana Ortiz García; a mi codirector, el doctor Jaime Iván López Veyna, y al maestro Andrés Salas Núñez, revisor. Gracias por su atención. Quedo atento a sus preguntas y comentarios.
 
 (Silencio. Deja que el jurado empiece.)
 

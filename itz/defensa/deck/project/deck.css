@@ -180,3 +180,10 @@ section.con-pie { padding-bottom: 80px; }
 .pie b { color: var(--ink); font-weight: 600; }
 .dark .pie { color: var(--muted-dark); }
 .dark .pie b { color: var(--paper); }
+
+/* Índice de la presentación con número de diapositiva (observación de la directora, 2026-12-10) */
+.toc { display: grid; grid-template-columns: 1fr 1fr; gap: 0 80px; align-content: start; }
+.toc .cap { font-family: 'Space Grotesk', sans-serif; font-size: 25px; font-weight: 600; color: var(--orange); margin: 14px 0 2px; }
+.toc .cap:first-child { margin-top: 0; }
+.toc .e { display: flex; justify-content: space-between; gap: 24px; font-size: 25px; line-height: 1.25; padding: 4px 0; border-bottom: 1px solid var(--line); }
+.toc .e b { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
