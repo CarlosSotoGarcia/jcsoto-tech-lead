@@ -42,6 +42,7 @@
     "pi3-generalizacion",
     "respuestas",
     "objetivos",
+    "conclusiones",
     "recomendaciones",
     "trabajo-futuro",
     "referencias-1",
@@ -78,7 +79,7 @@
       "start": "resultados"
     },
     "s6": {
-      "description": "Capítulo 6. Conclusiones y recomendaciones: respuestas, objetivos, recomendaciones y trabajo futuro.",
+      "description": "Capítulo 6. Conclusiones y recomendaciones: respuestas, objetivos, conclusiones, recomendaciones y trabajo futuro.",
       "start": "respuestas"
     },
     "s7": {

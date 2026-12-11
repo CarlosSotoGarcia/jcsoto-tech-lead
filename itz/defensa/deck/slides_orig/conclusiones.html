@@ -1,0 +1,15 @@
+<section id="conclusiones" data-transition="fade">
+<p class="kicker">CAPÍTULO 6 · CONCLUSIONES Y RECOMENDACIONES</p>
+<h2>Conclusiones</h2>
+<div class="cards c3 amplio grow">
+<div class="card"><p class="tag">Sistema implementado</p><p>Loom completó el ciclo, de la historia de usuario a la aplicación desplegada y probada, en los dos proyectos.</p></div>
+<div class="card"><p class="tag">Generalización</p><p>El mismo flujo funcionó en otro dominio y con otra pila tecnológica sin cambiar ninguna <i>skill</i>.</p></div>
+<div class="card"><p class="tag">Cobertura</p><p>Los 110 criterios de aceptación de las seis historias de usuario tienen al menos un caso de prueba.</p></div>
+<div class="card"><p class="tag">Revisión con contexto</p><p>Cambia el tipo de hallazgo: solo con contexto se detectaron incumplimientos de criterios de aceptación.</p></div>
+<div class="card"><p class="tag">Comprobación por ejecución</p><p>Las pruebas de humo y la integración continua detectaron defectos que la revisión de código no señaló.</p></div>
+<div class="card"><p class="tag">Proveedor intercambiable</p><p>Claude por API, Claude por CLI y Gemini se ejecutaron cambiando solo la configuración del Proyecto.</p></div>
+</div>
+<div class="verdict"><div class="v ok"><span class="ic">✓</span><p>Ocho de los once objetivos específicos se cumplieron y tres en parte, con un alcance ampliado: despliegue en Google Cloud, release automático y compuertas antes del Pull Request.</p></div></div>
+<div class="footer"><p>Loom · Defensa de tesis · Apartado 6.1</p><p class="num"></p></div>
+<aside>Un minuto. Es la diapositiva más importante: decir cada conclusión con su evidencia. Ciclo completo en E1c y E3c. Generalización: en E3c hubo que corregir tres supuestos de la plataforma (ADR-0086 a 0088), no de las skills. Cobertura: 110 de 110 criterios, medida con la referencia de cada caso a su criterio. Revisión: con la evaluación automática, la proporción de observaciones relevantes fue casi la misma (32.9 % y 30.4 %), pero solo la revisión con contexto evaluó el cambio contra los criterios. Ejecución: en E1c, la bitácora de auditoría solo apareció en las pruebas de humo; en E3c, nueve omisiones y dos paquetes detenidos por la integración continua. Proveedor: el intercambio se comprobó; la comparación de calidad y costo es trabajo futuro.</aside>
+</section>
